@@ -1,0 +1,2 @@
+# See INPUTS.md section 3. T0_s = 1/f0.
+station,lon,lat,T0_s,T0_min_s,T0_max_s,used_in_layer,source

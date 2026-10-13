@@ -1,0 +1,63 @@
+# Bangkok resonance exposure
+
+<!-- After the first Zenodo release, paste the DOI badge here. -->
+
+**Which parts of Bangkok have buildings whose natural sway period matches the period their own ground amplifies?**
+
+On 28 March 2025 the Mw 7.7 Mandalay earthquake shook Bangkok from about 1,000 km away. The city's soft-clay
+basin amplified long-period motion, with site periods from about 1 s to more than 6 s (Ornthammarath et al. 2025),
+the range in which tall buildings sway. This repository estimates, cell by cell (100 m), where building period and
+site period coincide.
+
+Companion to a separate measurement study of short-period Bangkok footbridges, which sit outside the amplified band.
+
+## Method in one paragraph
+
+GHSL building height → building period with an empirical formula fitted to measured Thai buildings (T = 0.019H)
+and, for comparison, ASCE 7 → site period from published microzonation → resonance index R = T_building / T_site
+→ share of built cells with 0.8 ≤ R ≤ 1.25, by district, with sensitivity to every assumption. Three validation
+gates: formula vs measured building periods (V1, kill gate), GHSL vs OpenStreetMap heights (V2), site-period layer
+vs independent HVSR stations (V3). Hypotheses and gate criteria were fixed in advance: see `PREREGISTRATION.md`
+and the tag `v0.1-prereg`.
+
+## Not claimed
+
+Not a risk or damage assessment. Nothing about any individual building. Exposure ≠ probability of damage.
+
+## Reproduce
+
+See **HOW-TO-RUN.md**. In short: `conda create -n brx -c conda-forge python=3.11 --file requirements.txt`,
+put inputs in `data/inputs/` (formats in **INPUTS.md**), run `python run_all.py`.
+
+## Repository map
+
+| Path | Contents |
+|---|---|
+| `src/resonance/` | config (every parameter), period formulas, grid, exposure maths |
+| `scripts/01…07` | pipeline steps, in order |
+| `gates/` | validation gates V1–V3 |
+| `data/inputs/` | hand-prepared inputs, each row cited (`templates/` has blank copies) |
+| `data/derived/` | GeoTIFFs produced by the scripts |
+| `results/`, `figures/` | numbers and figures in the paper, all script-generated |
+| `EQUATIONS.md` | every equation, its source, and where it is in the code |
+| `PREREGISTRATION.md`, `DECISIONS.md`, `AI-USE-LOG.md` | what was fixed in advance, every judgement call, AI use |
+| `CORRESPONDENCE.md` | every request for data or advice: who, when, what came back, what may be shared |
+| `tests/` | hand-checkable formula tests and an end-to-end run on synthetic data |
+
+## Data sources and licences
+
+| Data | Licence | Note |
+|---|---|---|
+| GHSL GHS-BUILT-H R2023A (European Commission, JRC) | CC BY 4.0 | not redistributed here; downloaded by `scripts/01` |
+| OpenStreetMap | ODbL | © OpenStreetMap contributors; files derived from OSM (`gate_v2_cells.csv`) are ODbL |
+| Site periods | per source | digitised from / supplied by published work, credited row by row |
+| Our derived data (`data/derived/`, `results/`) | CC BY 4.0 | except OSM-derived files above |
+| Code | MIT | see LICENSE |
+
+## Authors
+
+<Author 1> (Chindamanee School, Bangkok) · <Author 2> (<school>)
+
+## Cite
+
+See `CITATION.cff`, or use the "Cite this repository" button on GitHub.

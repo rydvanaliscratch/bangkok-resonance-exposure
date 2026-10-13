@@ -1,0 +1,2 @@
+# FALLBACK ONLY. T = 4H/Vs. See INPUTS.md section 2C.
+point_id,lon,lat,depth_m,vs_mps,source

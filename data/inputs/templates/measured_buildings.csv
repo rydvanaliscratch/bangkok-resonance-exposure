@@ -1,0 +1,2 @@
+# Fill one row per building per direction. See INPUTS.md section 1.
+building_id,name,height_m,storeys,T_measured_s,direction,condition,source

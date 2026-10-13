@@ -1,0 +1,24 @@
+# Correspondence log
+
+Every email about this project that asks for data, advice, or permission. **Summaries only, not full email text**:
+the other person has not agreed to have their words published. Keep the full emails in your inbox.
+Private email addresses are not written here.
+
+What this log is for: it lets the paper say honestly where every number came from, and it proves
+what was asked for and when if a source never answers.
+
+| # | Date sent | To (name, institution) | What we asked | Follow-up sent | Reply (date + one-line summary) | What we received | May we redistribute it? | May we name them in Acknowledgements? |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 2026-10-13 | Assoc. Prof. Dr. T. Ornthammarath, Mahidol University | Bangkok site-period values (or zone map) from his 2025 paper as data. Sent from school account; this IS the one follow-up to the 28 Sep footbridge email (no reply) | None: no further email | | | | |
+| 2 | not sent | Corresponding author, 2026 *J. Earthquake Eng.* tall-building paper | Decided 13 Oct: buy single-article access instead of emailing | | | | n/a (paper) | |
+| 3 | 2026-10-13 | Prof. Dr. N. Poovarodom, Thammasat University | Microtremor site-period values as data (table of points). He replied to the earlier footbridge email (28 Sep). 16:52 same day: P.S. in same thread asking for an author copy of his 2026 JEE paper (he is lead author) | Once, 20–23 Oct if no reply | | | | |
+
+## Rules
+
+- **Follow up once** after 7–10 days. Never a third email. No reply after ~2 weeks → use the fallback in the
+  project plan and write "requested on DATE, no response" in the Reply column.
+- **Data received privately** go in `data/private/` (not uploaded to GitHub or Zenodo) **unless** the sender
+  says in writing that they may be shared. The paper then says "available from [name] on request".
+- **Acknowledgements:** name someone only after they agree to it. Ask when you send them the draft.
+- **Personal communication** ("T. Ornthammarath, pers. comm., 12 Oct 2026") is cited in the paper only with
+  the person's permission, and only for facts, never for data you are withholding.
