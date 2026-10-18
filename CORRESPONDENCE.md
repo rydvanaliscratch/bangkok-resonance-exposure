@@ -9,7 +9,7 @@ what was asked for and when if a source never answers.
 
 | # | Date sent | To (name, institution) | What we asked | Follow-up sent | Reply (date + one-line summary) | What we received | May we redistribute it? | May we name them in Acknowledgements? |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 2026-10-13 | Assoc. Prof. Dr. T. Ornthammarath, Mahidol University | Bangkok site-period values (or zone map) from his 2025 paper as data. Sent from school account; this IS the one follow-up to the 28 Sep footbridge email (no reply) | None: no further email | | | | |
+| 1 | 2026-10-13 | Assoc. Prof. Dr. T. Ornthammarath, Mahidol University | Bangkok site-period values (or zone map) from his 2025 paper as data. Sent from school account; this IS the one follow-up to the 28 Sep footbridge email (no reply) | None: no further email | 2026-10-15: replied (content withheld until the sender permits it to be shared) | A qualitative statement, no data file | n/a | 2026-10-18: Rydvanali replied (thanks + asked which publication to cite / permission to cite as pers. comm.). Awaiting answer |
 | 2 | not sent | Corresponding author, 2026 *J. Earthquake Eng.* tall-building paper | Decided 13 Oct: buy single-article access instead of emailing | | | | n/a (paper) | |
 | 3 | 2026-10-13 | Prof. Dr. N. Poovarodom, Thammasat University | Microtremor site-period values as data (table of points). He replied to the earlier footbridge email (28 Sep). 16:52 same day: P.S. in same thread asking for an author copy of his 2026 JEE paper (he is lead author) | Once, 20–23 Oct if no reply | | | | |
 
