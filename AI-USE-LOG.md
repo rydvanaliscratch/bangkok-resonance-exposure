@@ -5,10 +5,11 @@ This log makes the answer easy and honest.
 
 ## Policy for this project
 
-- **Code:** written with Claude (Anthropic). Every equation is listed in EQUATIONS.md and was re-derived by Rydvanali.
+- **Code:** written with Claude (Anthropic). Every equation is listed in EQUATIONS.md; Rydvanali re-derives each one and ticks it there (in progress, not yet complete).
   The team checked the code's outputs against hand calculations (see tests/test_pipeline.py).
 - **Prose, literature summaries, interpretation:** written by the authors. No AI-drafted text in the paper.
 - **Data entry:** done by the authors from primary sources, each row cited.
+- **Repository documentation** (README, HOW-TO-RUN, INPUTS, EQUATIONS, these logs, and the wording of DECISIONS.md entries marked "Claude recorded/recommended/drafted"): drafted by Claude, checked and approved by the authors. It is not part of the paper.
 
 ## Entries
 
@@ -18,10 +19,12 @@ This log makes the answer easy and honest.
 | 2026-10-10 | Rydvanali | Claude | Before the pre-registration freeze: fixed H3 in scripts/06_sensitivity.py so its denominator matches PREREGISTRATION.md (cells exposed under either formula, not all built cells); added a test for it | Tests pass (3 passed); on synthetic data the old denominator gave 1.1%, the correct one 70% |
 | 2026-10-12 | Rydvanali | Claude | Coded the pre-registered additions: 100-cell rule, uniform-site-period baseline, V1 Clopper–Pearson interval, V2 bootstrap intervals; added tests | 4 tests pass; interval checked against the textbook value (7/10 → 0.348–0.933) |
 | 2026-10-13 | Rydvanali | Claude | V1 `condition` column: verdict on ambient (pre-earthquake) periods only, during/after reported; test added | 4 tests pass; a 'during' row 40% off does not change the verdict |
+| 2026-10-26 | Rydvanali | Claude | Wrote the task guide for Hamza (Project2-Hamza-guide.docx, outside the repo); JHSS fit review | Read and sent by Rydvanali |
+| 2026-10-27 | Rydvanali | Claude | Found the citation error (the formula paper is Ornthammarath et al. 2025, not "Yodsudjai"); drafted the V1 overlap rule and Fig 5 digitising rules (approved by Rydvanali, DECISIONS.md); rendered Fig 5 page as an image; sent one email to Dr Ornthammarath from Rydvanali's school account via Chrome, with Rydvanali's approval of the exact text (CORRESPONDENCE.md #4) | Rydvanali read and approved each rule and the email text before it was logged or sent |
+| 2026-10-28 | Rydvanali | Claude | Replaced template placeholders (<Author 1>, <Author 2>) in LICENSE and README with the authors' names; corrected the formula citation in code comments and EQUATIONS.md | Rydvanali spotted the placeholders |
 | | | | | |
 
 ## Suggested statement for the paper
 
-> The analysis code was written with the assistance of Claude (Anthropic). All equations were derived and
-> verified by the authors, and the code is openly available (DOI). The text, literature review and
-> interpretation are the authors' own.
+> The analysis code was written with an AI coding assistant (Claude, Anthropic) and verified by the authors
+> against hand calculations and tests; the text and interpretation are the authors' own.

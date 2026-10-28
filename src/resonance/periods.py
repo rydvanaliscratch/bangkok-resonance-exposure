@@ -9,12 +9,13 @@ from . import config
 
 
 def thai_H(H):
-    """Yodsudjai et al. (2025), Thai RC buildings on Bangkok soft soil: T = 0.019 H."""
+    """Ornthammarath et al. (2025), eq. 17, Bangkok RC buildings on soft soil: T = 0.019 H.
+    (Called "Yodsudjai et al. 2025" in PREREGISTRATION.md; see DECISIONS.md 2026-10-27.)"""
     return 0.019 * np.asarray(H, dtype=float)
 
 
 def thai_N(N):
-    """Yodsudjai et al. (2025), same data set, storey form: T = 0.069 N."""
+    """Ornthammarath et al. (2025), eq. 16, same data set, storey form: T = 0.069 N."""
     return 0.069 * np.asarray(N, dtype=float)
 
 

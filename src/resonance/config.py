@@ -30,7 +30,9 @@ GHSL_PRODUCT = "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100"
 MIN_BUILT_HEIGHT_M = 0.5      # below this a cell is treated as having no buildings
 STOREY_HEIGHT_M = 3.2         # used only where storeys must be converted to height or back
 
-# Height range the Thai formula was fitted on (Yodsudjai et al. 2025: 98 buildings, 7-142 m).
+# Height range the Thai formula was fitted on (Ornthammarath et al. 2025, J. Build. Eng. 100:111691:
+# T1 = 0.019H fitted to 74 Bangkok buildings, 7-142 m). PREREGISTRATION.md calls this paper "Yodsudjai et al. 2025";
+# the author name was wrong (DECISIONS.md, 2026-10-27).
 FORMULA_FIT_RANGE_M = (7.0, 142.0)
 
 # ---------------------------------------------------------------- building period formulas

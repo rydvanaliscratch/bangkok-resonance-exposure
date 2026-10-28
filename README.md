@@ -56,7 +56,7 @@ put inputs in `data/inputs/` (formats in **INPUTS.md**), run `python run_all.py`
 
 ## Authors
 
-<Author 1> (Chindamanee School, Bangkok) · <Author 2> (<school>)
+Rydvanali Yessimkhan (Chindamanee School, Bangkok) · Syed Muhammad Hamza Sohaib
 
 ## Cite
 
