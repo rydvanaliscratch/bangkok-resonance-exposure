@@ -5,3 +5,6 @@ __pycache__/
 .DS_Store
 *.aux.xml
 data/private/
+
+# Digitised from the private 2026 JEE paper; not shared without permission (DECISIONS 2026-10-27)
+data/inputs/measured_buildings.csv

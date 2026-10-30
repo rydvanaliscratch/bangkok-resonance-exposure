@@ -5,8 +5,8 @@ without looking at this page.** Tick each one only when you can.
 
 | # | Equation | Where in code | Source | Re-derived by Rydvanali |
 |---|---|---|---|---|
-| E1 | T = 0.019 H | `periods.thai_H` | Yodsudjai et al. (2025), fit to 98 measured Thai RC buildings, H = 7–142 m | ☐ |
-| E2 | T = 0.069 N, with N = H / h_storey | `periods.thai_N`, `thai_N_from_H` | same paper, storey form | ☐ |
+| E1 | T = 0.019 H | `periods.thai_H` | Ornthammarath et al. (2025), eq. 17, fit to 74 measured Bangkok RC buildings, H = 7–142 m (called "Yodsudjai et al. 2025" in PREREGISTRATION.md; see DECISIONS.md 2026-10-27) | ☐ |
+| E2 | T = 0.069 N, with N = H / h_storey | `periods.thai_N`, `thai_N_from_H` | same paper, eq. 16, storey form | ☐ |
 | E3 | T = 0.0488 H^0.75 | `periods.asce_other` | ASCE 7 approximate period, "all other structural systems", SI (C_t = 0.02 in ft units) | ☐ |
 | E4 | T = 0.0466 H^0.9 | `periods.asce_mrf` | ASCE 7, concrete moment-resisting frame, SI (C_t = 0.016 in ft units) | ☐ |
 | E5 | R = T_building / T_site | `exposure.resonance` | definition | ☐ |
