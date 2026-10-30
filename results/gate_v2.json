@@ -1,0 +1,32 @@
+{
+  "osm_buildings_with_height": 24469,
+  "share_from_height_tag": 0.059299521843965836,
+  "cells_compared": 1540,
+  "min_buildings_per_cell": 3,
+  "pearson_r": 0.4086924344221392,
+  "spearman_rho": 0.5082317543618734,
+  "mean_bias_ghsl_minus_osm_m": 3.8668222369854224,
+  "median_ratio_ghsl_over_osm": 1.3360535353422165,
+  "enough_cells": true,
+  "caveat": "OSM covers only tagged buildings, which skew tall and central; GHSL ANBH averages all built surface in the cell. The bias reported is between these two things, not a pure GHSL error.",
+  "ci95_bootstrap": {
+    "pearson_r": [
+      0.3566166895084701,
+      0.4615734896323946
+    ],
+    "spearman_rho": [
+      0.4633657616650484,
+      0.5509431285349007
+    ],
+    "mean_bias_ghsl_minus_osm_m": [
+      3.2282415633428014,
+      4.425361747660458
+    ],
+    "median_ratio_ghsl_over_osm": [
+      1.3064983202695593,
+      1.3716044673607464
+    ],
+    "resamples": 2000,
+    "seed": 20261012
+  }
+}
