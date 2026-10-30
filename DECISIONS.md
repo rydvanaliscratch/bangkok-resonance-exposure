@@ -35,4 +35,5 @@ reversed, add a new entry saying so.
 | | | ASCE 7 edition and Table 12.8-2 values checked: | |
 
 | 2026-10-30 | Hamza | GHSL tile R8_C28 downloaded | Required for scripts 1–3 building height processing |
+
 | 2026-10-30 | Hamza | Downloaded OpenStreetMap building heights via Overpass Turbo fallback | Required for Gate V2 height comparison analysis |
