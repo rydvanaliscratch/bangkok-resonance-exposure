@@ -22,3 +22,5 @@ reversed, add a new entry saying so.
 | | | Study-area bounding box confirmed against district file: | |
 | | | Site-period source and digitising method: | |
 | | | ASCE 7 edition and Table 12.8-2 values checked: | |
+
+| 2026-10-30 | Hamza | GHSL tile R8_C28 downloaded | Required for scripts 1–3 building height processing |

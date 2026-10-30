@@ -1,0 +1,17 @@
+{
+  "source_files": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R8_C28.tif"
+  ],
+  "grid_cells": 411348,
+  "built_cells": 314806,
+  "height_m_percentiles_5_50_95_99": [
+    1.0548379153053697,
+    6.274299245002522,
+    14.340130879501608,
+    22.77291770943319
+  ],
+  "max_height_m": 71.30171807219665,
+  "built_cells_below_fit_range": 170118,
+  "built_cells_in_fit_range": 144688,
+  "built_cells_above_fit_range": 0
+}
