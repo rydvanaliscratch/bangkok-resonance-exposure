@@ -22,6 +22,7 @@ This log makes the answer easy and honest.
 | 2026-10-26 | Rydvanali | Claude | Wrote the task guide for Hamza (Project2-Hamza-guide.docx, outside the repo); JHSS fit review | Read and sent by Rydvanali |
 | 2026-10-27 | Rydvanali | Claude | Found the citation error (the formula paper is Ornthammarath et al. 2025, not "Yodsudjai"); drafted the V1 overlap rule and Fig 5 digitising rules (approved by Rydvanali, DECISIONS.md); rendered Fig 5 page as an image; sent one email to Dr Ornthammarath from Rydvanali's school account via Chrome, with Rydvanali's approval of the exact text (CORRESPONDENCE.md #4) | Rydvanali read and approved each rule and the email text before it was logged or sent |
 | 2026-10-28 | Rydvanali | Claude | Replaced template placeholders (<Author 1>, <Author 2>) in LICENSE and README with the authors' names; corrected the formula citation in code comments and EQUATIONS.md | Rydvanali spotted the placeholders |
+| 2026-10-30 | Rydvanali | Claude | Viewed a 70 dpi copy of Fig 5's page only to read the axis labels after a wrong calibration (no marker value read); drafted the V1 counting-unit rule (option B, approved by Rydvanali) | Rydvanali approved before any dot was read |
 | | | | | |
 
 ## Suggested statement for the paper
