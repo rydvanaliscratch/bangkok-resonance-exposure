@@ -24,6 +24,7 @@ This log makes the answer easy and honest.
 | 2026-10-28 | Rydvanali | Claude | Replaced template placeholders (<Author 1>, <Author 2>) in LICENSE and README with the authors' names; corrected the formula citation in code comments and EQUATIONS.md | Rydvanali spotted the placeholders |
 | 2026-10-30 | Rydvanali | Claude | Viewed a 70 dpi copy of Fig 5's page only to read the axis labels after a wrong calibration (no marker value read); drafted the V1 counting-unit rule (option B, approved by Rydvanali) | Rydvanali approved before any dot was read |
 | 2026-11-01 | Rydvanali | Claude | Moved Hamza's two 30 Oct rows into the DECISIONS.md table (formatting only); drafted the amendment that has Claude's script read the Fig 5 markers, with Rydvanali's overlay and 20-marker checks | Approved by Rydvanali before any marker was read |
+| 2026-11-01/02 | Rydvanali | Claude | Wrote scripts/digitise_fig5.py (reads the Fig 5 Mode-1 markers); after Rydvanali's 20-marker check found 3 failures, added the 'all-round' and 'not-a-solid-mass' tests | Rydvanali ran the script himself (identical output), did the overlay check and read 20 random markers by eye |
 | | | | | |
 
 ## Suggested statement for the paper
