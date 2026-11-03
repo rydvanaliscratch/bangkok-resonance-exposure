@@ -40,7 +40,7 @@ EXCLUDE = [(150, 845, 440, 1042),     # legend box (crop coordinates: row0, row1
 RING_IN, RING_OUT = 10.5, 14.5        # marker ring radii in pixels (measured on isolated markers)
 THRESHOLD = 0.65                      # share of the ring that must be red
 MERGE_PX = 3                          # peaks closer than this are one marker
-LINK_DX = 4                           # max horizontal offset (px) for two markers on one vertical line
+LINK_DX = 2                           # max horizontal offset (px) for two markers on one vertical line (was 4 before 2 Nov)
 DENSE_BELOW_M = 40                    # below this height markers overlap heavily: flagged
 SEED = 20261101                       # pre-registered seed for the 20-marker check (DECISIONS 1 Nov)
 
@@ -157,16 +157,32 @@ def detect(red):
 
 
 def linked(red, a, b):
-    """True if markers a and b sit on one vertical red line."""
+    """True if markers a and b sit on one vertical red line.
+
+    Tightened on 2 Nov 2026 (after the 20-marker check), to split groups of circles that only touch:
+      - the two centres must be within LINK_DX px horizontally;
+      - the line runs centre to centre, so it must be visible inside BOTH circles (just below the upper
+        centre and just above the lower centre, on at least 4 of 6 rows);
+      - where the circles do not touch, the gap between them must be bridged by red on >= 90% of rows,
+        and the line's own centre in that gap must be within 1.5 px of the two marker centres.
+    """
     (ya, xa, _), (yb, xb, _) = sorted([a, b])
     if abs(xa - xb) > LINK_DX:
         return False
     x = int(round((xa + xb) / 2))
+    ia, ib = int(round(ya)), int(round(yb))
+    # at least 4 of the 6 rows (another drawn line crossing the circle can hide the red line for a row or two)
+    if not (red[ia + 3:ia + 9, x - 1:x + 2].any(1).sum() >= 4 and red[ib - 8:ib - 2, x - 1:x + 2].any(1).sum() >= 4):
+        return False
     top, bot = int(ya + RING_OUT + 1), int(yb - RING_OUT - 1)
     if bot <= top:                                          # rings touch or overlap
         return True
-    strip = red[top:bot, x - 2:x + 3].any(1)
-    return strip.mean() >= 0.9
+    strip = red[top:bot, x - 5:x + 6]
+    if strip[:, 3:8].any(1).mean() < 0.9:
+        return False
+    cols = strip.sum(0).astype(float)
+    centre = (cols * np.arange(-5, 6)).sum() / max(cols.sum(), 1)
+    return abs(centre) <= 1.5
 
 
 def main():
