@@ -19,6 +19,8 @@ Method, in plain words:
   4. Slide a ring the size of one marker over the red pixels; where the ring is mostly red, there is a marker.
   5. Markers joined by a red vertical line are one building: upper = 'longer', lower = 'shorter'.
      A lone marker = 'longer'. Three or more joined markers = 'chain' (pairing cannot be read; reported).
+  Checks that a detection is a real circle (added after Rydvanali's 20-marker checks, DECISIONS 2 and 3 Nov):
+  red all the way round; not inside a solid mass; and (3 Nov) a CLOSED ring, i.e. the white inside does not leak out.
 """
 import csv
 import sys
@@ -42,6 +44,8 @@ THRESHOLD = 0.65                      # share of the ring that must be red
 MERGE_PX = 3                          # peaks closer than this are one marker
 LINK_DX = 2                           # max horizontal offset (px) for two markers on one vertical line (was 4 before 2 Nov)
 DENSE_BELOW_M = 40                    # below this height markers overlap heavily: flagged
+CLOSED_REACH_PX = 12                  # closed-ring test (3 Nov): empty inside may reach at most this far from the centre
+WHITE_MIN = 200                       # a pixel is 'paper' if all three colour values are above this
 SEED = 20261101                       # pre-registered seed for the 20-marker check (DECISIONS 1 Nov)
 
 
@@ -95,7 +99,7 @@ def red_mask(img):
     return (r > 150) & (r - g > 60) & (np.abs(g - b) < 40)
 
 
-def detect(red):
+def detect(red, img):
     R = int(RING_OUT) + 2
     yy, xx = np.mgrid[-R:R + 1, -R:R + 1]
     d = np.hypot(yy, xx)
@@ -153,7 +157,30 @@ def detect(red):
             longest = max(longest, run)
         return longest <= 2 and win[inner].mean() < 0.65
     pts = [p for p in pts if p in filled or real_circle(p)]
-    return pts
+    # Added 3 Nov 2026 after Rydvanali's second 20-marker check (check 5, M018 at 34.2 m: a ring placed on a
+    # white hole between neighbouring circles, with no circle of its own). A real open circle is a CLOSED ring:
+    # the white paper inside it is walled in by the ring. Starting from the white pixels within 6 px of the
+    # centre, follow connected white paper outwards; any coloured pixel (red, blue, black, orange, purple) is a
+    # wall. If the white reaches further than CLOSED_REACH_PX from the centre, the inside leaks out through a
+    # gap, so there is no circle centred here, and the detection is dropped. Filled markers are exempt; a
+    # detection with (almost) no white inside (reach < 8 px: inside a solid red mass, where no one can see whether
+    # a circle is there) is kept and flagged 'solid_mass' in main(), and reported.
+    # Threshold set on this figure: every closed ring reaches 8.1-10.8 px (inner ring radius about 10.5 px); the
+    # dropped detections reach 13.6 px or more (no value lies between 10.8 and 13.6).
+    white = img.min(2) > WHITE_MIN
+    Rc = 30
+    yc, xc = np.mgrid[-Rc:Rc + 1, -Rc:Rc + 1]
+    dc = np.hypot(yc, xc)
+    def reach(p):
+        y, x = int(round(p[0])), int(round(p[1]))
+        w = white[y - Rc:y + Rc + 1, x - Rc:x + Rc + 1]
+        if w.shape != dc.shape:
+            return np.inf
+        lab, _ = nd.label(w)
+        seeds = set(lab[(dc <= 6) & w].ravel()) - {0}
+        return float(dc[np.isin(lab, list(seeds))].max()) if seeds else 0.0
+    pts = [(p[0], p[1], p[2], reach(p)) for p in pts]
+    return [p for p in pts if p[:3] in [f[:3] for f in filled] or p[3] <= CLOSED_REACH_PX]
 
 
 def linked(red, a, b):
@@ -166,7 +193,7 @@ def linked(red, a, b):
       - where the circles do not touch, the gap between them must be bridged by red on >= 90% of rows,
         and the line's own centre in that gap must be within 1.5 px of the two marker centres.
     """
-    (ya, xa, _), (yb, xb, _) = sorted([a, b])
+    (ya, xa, *_), (yb, xb, *_) = sorted([a, b])
     if abs(xa - xb) > LINK_DX:
         return False
     x = int(round((xa + xb) / 2))
@@ -189,7 +216,7 @@ def main():
     img = load()
     cal = calibrate(img)
     red = red_mask(img)
-    pts = detect(red)
+    pts = detect(red, img)
     H = lambda x: (x - cal["x0"]) / cal["px_per_m"]
     T = lambda y: (cal["y0"] - y) / cal["px_per_s"]
 
@@ -213,7 +240,7 @@ def main():
         g = sorted(g, key=lambda i: pts[i][0])              # top (longest period) first
         kind = {1: "single", 2: "pair"}.get(len(g), "chain")
         for k, i in enumerate(g):
-            y, x, s = pts[i]
+            y, x, s, reach = pts[i]
             role = "longer" if k == 0 and kind != "chain" else ("shorter" if kind == "pair" else
                                                                ("chain" if kind == "chain" else "longer"))
             h, t = H(x), T(y)
@@ -222,6 +249,8 @@ def main():
                 flags.append("dense_region")
             if s < 0.8:
                 flags.append("weak_match")
+            if reach < 8 and s < 0.99:           # (almost) no white inside, and not a clean filled disc
+                flags.append("solid_mass")
             rows.append(dict(marker_id=f"M{len(rows)+1:03d}", building=f"B{b:03d}", group=kind, role=role,
                              height_m=round(h, 1), T_s=round(t, 3), ring_score=round(s, 2),
                              px_x=round(x + CROP[2], 1), px_y=round(y + CROP[0], 1), flags=";".join(flags)))
