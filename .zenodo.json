@@ -1,14 +1,30 @@
 {
   "title": "Bangkok resonance exposure: building and site periods after the 2025 Mw 7.7 Mandalay earthquake (data and code)",
   "upload_type": "software",
-  "description": "Code and derived data estimating where the fundamental period of Bangkok's building stock coincides with the local site period of the Bangkok basin. Building heights from GHSL GHS-BUILT-H R2023A; periods from an empirical formula fitted to measured Thai buildings; site periods from published microzonation. Derived data CC BY 4.0 except OSM-derived files (ODbL). Not a risk assessment.",
+  "description": "Code and derived data estimating where the fundamental period of Bangkok's building stock coincides with the local site period of the Bangkok basin. Building heights from GHSL GHS-BUILT-H R2023A; periods from an empirical formula fitted to measured Thai buildings; site periods from published HVSR studies. Derived data CC BY 4.0 except OSM-derived files (ODbL). Not a risk assessment.",
   "creators": [
-    {"name": "Yessimkhan, Rydvanali", "affiliation": "Chindamanee School, Bangkok, Thailand"},
-    {"name": "Sohaib, Syed Muhammad Hamza", "affiliation": "Chindamanee School, Bangkok, Thailand"}
+    {
+      "name": "Yessimkhan, Rydvanali",
+      "affiliation": "Chindamanee School, Bangkok, Thailand"
+    },
+    {
+      "name": "Sohaib, Syed Muhammad Hamza"
+    }
   ],
   "license": "MIT",
-  "keywords": ["Bangkok", "site period", "building period", "resonance", "soft soil", "2025 Mandalay earthquake"],
+  "keywords": [
+    "Bangkok",
+    "site period",
+    "building period",
+    "resonance",
+    "soft soil",
+    "2025 Mandalay earthquake"
+  ],
   "related_identifiers": [
-    {"identifier": "10.1007/s10518-025-02295-7", "relation": "references", "scheme": "doi"}
+    {
+      "identifier": "10.1007/s10518-025-02295-7",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ]
 }

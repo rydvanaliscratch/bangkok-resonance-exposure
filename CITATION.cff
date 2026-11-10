@@ -9,7 +9,7 @@ authors:
     # orcid: "https://orcid.org/0000-0000-0000-0000"
   - family-names: "Sohaib"
     given-names: "Syed Muhammad Hamza"
-    affiliation: "Chindamanee School, Bangkok, Thailand"
+    # affiliation: TO FILL IN - Hamza's exact school name (Karachi, Pakistan); he is NOT at Chindamanee (DECISIONS 2026-11-10)
 license: MIT
 version: "0.1.0"
 keywords: [Bangkok, site period, building period, resonance, soft soil, "2025 Mandalay earthquake"]
