@@ -1,11 +1,11 @@
 {
   "method": "points",
-  "input_features": 5,
-  "cells_covered": 67526,
+  "input_features": 126,
+  "cells_covered": 411348,
   "cells_total": 411348,
   "site_T_min_median_max_s": [
-    0.6804338077403076,
-    0.7766353115490644,
-    0.8597658179872358
+    0.49044209523158283,
+    0.7423975318909041,
+    1.0194256040253504
   ]
 }

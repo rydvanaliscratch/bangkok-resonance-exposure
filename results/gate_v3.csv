@@ -1,0 +1,6 @@
+station,lon,lat,T0_s,T0_min_s,T0_max_s,used_in_layer,source,layer_T_s,agrees,independent
+AIT,100.610,14.080,0.760,,,no,"Subedi et al. 2021, Front. Built Environ. 7:651902, Table 1 + text",,False,True
+CU,100.530,13.740,0.790,,,no,"Subedi et al. 2021, Front. Built Environ. 7:651902, Table 1 + text",0.728,True,True
+KU,100.570,13.850,0.680,,,no,"Subedi et al. 2021, Front. Built Environ. 7:651902, Table 1 + text",0.643,True,True
+MU,100.320,13.790,0.860,,,no,"Subedi et al. 2021, Front. Built Environ. 7:651902, Table 1 + text",0.644,False,True
+TMD,100.610,13.670,0.850,,,no,"Subedi et al. 2021, Front. Built Environ. 7:651902, Table 1 + text",0.687,True,True
