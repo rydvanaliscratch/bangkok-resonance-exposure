@@ -5,19 +5,19 @@ without looking at this page.** Tick each one only when you can.
 
 | # | Equation | Where in code | Source | Re-derived by Rydvanali |
 |---|---|---|---|---|
-| E1 | T = 0.019 H | `periods.thai_H` | Ornthammarath et al. (2025), eq. 17, fit to 74 measured Bangkok RC buildings, H = 7–142 m (called "Yodsudjai et al. 2025" in PREREGISTRATION.md; see DECISIONS.md 2026-10-27) | ☐ |
-| E2 | T = 0.069 N, with N = H / h_storey | `periods.thai_N`, `thai_N_from_H` | same paper, eq. 16, storey form | ☐ |
-| E3 | T = 0.0488 H^0.75 | `periods.asce_other` | ASCE 7 approximate period, "all other structural systems", SI (C_t = 0.02 in ft units) | ☐ |
-| E4 | T = 0.0466 H^0.9 | `periods.asce_mrf` | ASCE 7, concrete moment-resisting frame, SI (C_t = 0.016 in ft units) | ☐ |
-| E5 | R = T_building / T_site | `exposure.resonance` | definition | ☐ |
-| E6 | in resonance ⇔ 0.80 ≤ R ≤ 1.25 | `exposure.resonance` | window choice, varied in step 6 | ☐ |
-| E7 | T_site = 4 H_soil / V_s | `periods.site_period_from_depth` | quarter-wavelength resonance of a uniform soil layer on rigid base (fallback only) | ☐ |
-| E8 | T = 1 / f | done by hand when entering data | definition of period | ☐ |
+| E1 | T = 0.019 H | `periods.thai_H` | Ornthammarath et al. (2025), eq. 17, fit to 74 measured Bangkok RC buildings, H = 7–142 m (called "Yodsudjai et al. 2025" in PREREGISTRATION.md; see DECISIONS.md 2026-10-27) | ☑ re-derived 15 Nov 2026 |
+| E2 | T = 0.069 N, with N = H / h_storey | `periods.thai_N`, `thai_N_from_H` | same paper, eq. 16, storey form | ☑ re-derived 15 Nov 2026 |
+| E3 | T = 0.0488 H^0.75 | `periods.asce_other` | ASCE 7 approximate period, "all other structural systems", SI (C_t = 0.02 in ft units) | ☑ re-derived 15 Nov 2026 |
+| E4 | T = 0.0466 H^0.9 | `periods.asce_mrf` | ASCE 7, concrete moment-resisting frame, SI (C_t = 0.016 in ft units) | ☑ re-derived 15 Nov 2026 |
+| E5 | R = T_building / T_site | `exposure.resonance` | definition | ☑ re-derived 15 Nov 2026 |
+| E6 | in resonance ⇔ 0.80 ≤ R ≤ 1.25 | `exposure.resonance` | window choice, varied in step 6 | ☑ re-derived 15 Nov 2026 |
+| E7 | T_site = 4 H_soil / V_s | `periods.site_period_from_depth` | quarter-wavelength resonance of a uniform soil layer on rigid base (fallback only) | ☑ re-derived 15 Nov 2026 |
+| E8 | T = 1 / f | done by hand when entering data | definition of period | ☑ re-derived 15 Nov 2026 |
 | E9 | relative error = (T_pred − T_meas) / T_meas | `gates/v1_formula_check.py` | definition | ☐ |
 | E10 | Pearson r, Spearman ρ, mean bias | `gates/v2_osm_heights.py` | standard statistics | ☐ |
 | E11 | 95% interval for a fraction k/n (Clopper–Pearson): lower = Beta⁻¹(0.025; k, n−k+1), upper = Beta⁻¹(0.975; k+1, n−k) | `gates/v1_formula_check.clopper_pearson` | Clopper & Pearson (1934). Check: 7 of 10 → 0.348–0.933 | ☐ |
 | E12 | Bootstrap interval: resample the cells with replacement 2,000 times, recompute the statistic, take the 2.5th and 97.5th percentiles | `gates/v2_osm_heights.bootstrap` | Efron (1979), percentile bootstrap | ☐ |
-| E13 | Baseline: T_site = median of the site-period layer over built cells, the same everywhere; then E5–E6 | `scripts/06_sensitivity.py` | pre-registered comparison, 12 Oct 2026 | ☐ |
+| E13 | Baseline: T_site = median of the site-period layer over built cells, the same everywhere; then E5–E6 | `scripts/06_sensitivity.py` | pre-registered comparison, 12 Oct 2026 | ☑ re-derived 15 Nov 2026 |
 
 ## Things to be able to explain, not just recite
 
