@@ -5,10 +5,10 @@ This log makes the answer easy and honest.
 
 ## Policy for this project
 
-- **Code:** written with Claude (Anthropic). Every equation is listed in EQUATIONS.md; Rydvanali re-derives each one and ticks it there (in progress, not yet complete).
+- **Code:** written with Claude (Anthropic). Every equation is listed in EQUATIONS.md; Rydvanali re-derives each one and ticks it there (NOT YET DONE as of 15 Nov 2026; must be done before submission, or this sentence is removed).
   The team checked the code's outputs against hand calculations (see tests/test_pipeline.py).
 - **Prose, literature summaries, interpretation:** written by the authors. No AI-drafted text in the paper.
-- **Data entry:** done by the authors from primary sources, each row cited.
+- **Data entry and extraction:** values read from figures and tables by Claude-written scripts (Fig 5 of Poovarodom et al. 2026: scripts/digitise_fig5.py; Poovarodom et al. 2013 site table: scripts/extract_rdg2013_sites.py) or typed by Claude (Subedi et al. 2021, 5 rows), then checked by the authors against the source (Fig 5: two blind 20-marker checks and an overlay check by Rydvanali; Subedi: all 15 numbers by Rydvanali; Poovarodom 2013: blind 20-site check by Hamza, pending). Each row cites its source. (Corrected 15 Nov 2026: this line earlier said 'done by the authors', which stopped being true when the scripts were introduced on 1 and 15 Nov.)
 - **Repository documentation** (README, HOW-TO-RUN, INPUTS, EQUATIONS, these logs, and the wording of DECISIONS.md entries marked "Claude recorded/recommended/drafted"): drafted by Claude, checked and approved by the authors. It is not part of the paper.
 
 ## Entries
@@ -29,9 +29,26 @@ This log makes the answer easy and honest.
 | 2026-11-10 | Rydvanali | Claude | Rewrote gates/v1_formula_check.py for the 27 Oct / 30 Oct / 10 Nov V1 rules (verdict set, longer marker, chain interpretations, R9 close calls, secondary results; test-data behaviour unchanged); merged the DECISIONS.md conflict with Hamza's V2 entry (both kept verbatim); checked 1 s site-period sources (Subedi 2021, Pornsopin 2024); critical review of the whole project; drafted PREREG-CHANGES.md; fixed Hamza's affiliation in CITATION.cff/.zenodo.json | Rydvanali approved each decision before it was logged; V1 not yet run by the authors |
 | 2026-11-10 | Rydvanali | Claude | ORIGIN OF THE 'YODSUDJAI' ERROR (recorded for honesty): the wrong first-author name first appears in Claude's literature notes of 20 Sep 2026 (earthquake-project-options.md, outside the repo), with the correct journal, volume, title and formula; it was copied into the project plan and the sealed pre-registration without checking the PDF's author list. Claude found it on 27 Oct when reading the PDF | An AI citation error, caught before any result; the paper is identified unambiguously in the pre-registration by journal, year, formula and building count |
 | 2026-11-15 | Rydvanali | Claude | Found the Poovarodom et al. 2013 TSRI report (149 Bangkok-area microtremor sites); wrote scripts/extract_rdg2013_sites.py, which reads site IDs, coordinates (Table 4.12) and TP (Table 4.15) from the PDF text, and built the new site_periods_points.csv (126 sites with a peak), hvsr_stations.csv (Subedi's 5 sites for V3) and a blind 20-site check sheet; wrote Hamza's task 4b guide | Page numbers checked against the PDF; 20 random rows to be checked blind by Hamza; Subedi values were checked by Rydvanali on 10 Nov |
+| 2026-11-15 | Rydvanali | Claude | Corrected two policy lines that were no longer true (data entry; equation re-derivation status); added the 'Who did what' table and the checklist for the paper's AI statement; wrote scripts/make_districts.py and Hamza's districts guide | Rydvanali asked for these on 15 Nov after reading the log |
 | | | | | |
 
-## Suggested statement for the paper
+## Who did what (contributions; added 15 Nov 2026 so the log shows the whole picture, not only the AI's part)
+
+| | Rydvanali (lead author) | Hamza (co-author) | Claude (AI assistant, not an author) |
+|---|---|---|---|
+| Question and design | Chose this project from several options; set the hypotheses and pass marks; sealed the pre-registration | Confirmed the pre-registration and the V1 rule before sealing | Proposed the project idea, plan and draft hypotheses (Sep-Oct) |
+| Decisions after the seal | Made every decision in DECISIONS.md (chose among options, sometimes asked for changes, e.g. splitting linked markers) | Confirmed the 10 Nov decisions | Drafted options and recommendations; recorded them |
+| Data | Obtained the 2026 paper from its author; checked Fig 5 (overlay, two blind 20-marker checks, 15 removed detections); checked all Subedi values; downloaded the 2013 report | Downloaded the GHSL heights and 24,469 OSM buildings; ran scripts 1-3 and gate V2; districts file and 20-site check (in progress) | Found sources; wrote the scripts that read Fig 5 and the 2013 table |
+| Code and runs | Ran every script on his own computer and confirmed identical output | Ran scripts 1-3 and V2 | Wrote all analysis code and tests |
+| Correspondence | Wrote and sent the emails (one, 27 Oct, sent via Chrome by Claude with his approval of the exact text) | - | Drafted email texts on request |
+| Paper | Writes Methods, Results, half the Discussion | Writes Introduction, literature check, half the Discussion | Outlines and fact-checks only; no paper prose |
+
+## What the paper's AI statement must cover (the authors write the wording)
+The statement must not be narrower than this log. It must mention: (1) the analysis code; (2) the scripts that extracted data
+from Fig 5 and from the 2013 site table, and the authors' checks of them; (3) help finding sources and drafting decision rules
+and reviews of the project; (4) that all text, interpretation and decisions are the authors'.
+
+## Earlier suggested statement (superseded 15 Nov 2026: too narrow, see above)
 
 > The analysis code was written with an AI coding assistant (Claude, Anthropic) and verified by the authors
 > against hand calculations and tests; the text and interpretation are the authors' own.
