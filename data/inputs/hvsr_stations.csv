@@ -1,0 +1,8 @@
+# Independent ~1 s stations for gate V3 (DECISIONS 15 Nov 2026). Same values Rydvanali checked on 10 Nov (all 15 numbers match the paper).
+# Not used to build the layer (the layer is Poovarodom et al. 2013, 126 sites), so used_in_layer = no.
+station,lon,lat,T0_s,T0_min_s,T0_max_s,used_in_layer,source
+AIT,100.61,14.08,0.76,,,no,"Subedi et al. 2021, Front. Built Environ. 7:651902, Table 1 + text"
+CU,100.53,13.74,0.79,,,no,"Subedi et al. 2021, Front. Built Environ. 7:651902, Table 1 + text"
+KU,100.57,13.85,0.68,,,no,"Subedi et al. 2021, Front. Built Environ. 7:651902, Table 1 + text"
+MU,100.32,13.79,0.86,,,no,"Subedi et al. 2021, Front. Built Environ. 7:651902, Table 1 + text"
+TMD,100.61,13.67,0.85,,,no,"Subedi et al. 2021, Front. Built Environ. 7:651902, Table 1 + text"
