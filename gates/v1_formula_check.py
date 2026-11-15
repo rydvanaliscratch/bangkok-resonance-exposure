@@ -175,7 +175,8 @@ def main():
         # secondary results (never the verdict)
         bld = df[df.role == "longer"]
         summary["secondary_all_buildings_longer_marker"] = {
-            "label": "may include buildings used to fit the formula (below 142 m)",
+            "label": ("label based on a private reply, withheld (CORRESPONDENCE #4); "
+                      "added after pre-registration; never the verdict (DECISIONS 13 Nov)"),
             "n": int(len(bld)), "formulas": score(bld)}
         summary["secondary_every_marker"] = {"label": "every Mode-1 marker; two markers of one building are not independent",
                                              "n": int(len(df)), "formulas": score(df)}
