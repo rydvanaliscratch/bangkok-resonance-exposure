@@ -1,0 +1,26 @@
+{
+  "formula": "thai_H",
+  "window": [
+    0.8,
+    1.25
+  ],
+  "built_cells_with_site_period": 314806,
+  "exposed_cells_central": 999,
+  "exposed_fraction_central": 0.003173382972370285,
+  "exposed_fraction_robust": 0.003173382972370285,
+  "exposed_fraction_possible": 0.003173382972370285,
+  "within_fit_range": {
+    "built_cells_with_site_period": 144688,
+    "exposed_cells_central": 999,
+    "exposed_fraction_central": 0.006904511777065133,
+    "exposed_fraction_robust": 0.006904511777065133,
+    "exposed_fraction_possible": 0.006904511777065133
+  },
+  "H2_share_of_exposed_cells_15_to_40_storeys": 0.007007007007007007,
+  "exposed_cells_height_m_percentiles_5_50_95": [
+    28.839008712768553,
+    34.8193244934082,
+    44.89858322143554
+  ],
+  "hypothesis_status": "tested"
+}

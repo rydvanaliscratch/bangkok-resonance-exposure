@@ -13,10 +13,10 @@ without looking at this page.** Tick each one only when you can.
 | E6 | in resonance ⇔ 0.80 ≤ R ≤ 1.25 | `exposure.resonance` | window choice, varied in step 6 | ☑ re-derived 15 Nov 2026 |
 | E7 | T_site = 4 H_soil / V_s | `periods.site_period_from_depth` | quarter-wavelength resonance of a uniform soil layer on rigid base (fallback only) | ☑ re-derived 15 Nov 2026 |
 | E8 | T = 1 / f | done by hand when entering data | definition of period | ☑ re-derived 15 Nov 2026 |
-| E9 | relative error = (T_pred − T_meas) / T_meas | `gates/v1_formula_check.py` | definition | ☐ |
-| E10 | Pearson r, Spearman ρ, mean bias | `gates/v2_osm_heights.py` | standard statistics | ☐ |
-| E11 | 95% interval for a fraction k/n (Clopper–Pearson): lower = Beta⁻¹(0.025; k, n−k+1), upper = Beta⁻¹(0.975; k+1, n−k) | `gates/v1_formula_check.clopper_pearson` | Clopper & Pearson (1934). Check: 7 of 10 → 0.348–0.933 | ☐ |
-| E12 | Bootstrap interval: resample the cells with replacement 2,000 times, recompute the statistic, take the 2.5th and 97.5th percentiles | `gates/v2_osm_heights.bootstrap` | Efron (1979), percentile bootstrap | ☐ |
+| E9 | relative error = (T_pred − T_meas) / T_meas | `gates/v1_formula_check.py` | definition | ☑ re-derived 16 Nov 2026 |
+| E10 | Pearson r, Spearman ρ, mean bias | `gates/v2_osm_heights.py` | standard statistics | ☑ re-derived 16 Nov 2026 |
+| E11 | 95% interval for a fraction k/n (Clopper–Pearson): lower = Beta⁻¹(0.025; k, n−k+1), upper = Beta⁻¹(0.975; k+1, n−k) | `gates/v1_formula_check.clopper_pearson` | Clopper & Pearson (1934). Check: 7 of 10 → 0.348–0.933 | ☑ re-derived 16 Nov 2026 |
+| E12 | Bootstrap interval: resample the cells with replacement 2,000 times, recompute the statistic, take the 2.5th and 97.5th percentiles | `gates/v2_osm_heights.bootstrap` | Efron (1979), percentile bootstrap | ☑ re-derived 16 Nov 2026 |
 | E13 | Baseline: T_site = median of the site-period layer over built cells, the same everywhere; then E5–E6 | `scripts/06_sensitivity.py` | pre-registered comparison, 12 Oct 2026 | ☑ re-derived 15 Nov 2026 |
 
 ## Things to be able to explain, not just recite

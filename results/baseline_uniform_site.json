@@ -1,0 +1,16 @@
+{
+  "uniform_site_period_s": 0.7367131114006042,
+  "spatial_layer": {
+    "built_cells_with_site_period": 314806,
+    "exposed_cells_central": 999,
+    "exposed_fraction_central": 0.003173382972370285
+  },
+  "uniform_site_period": {
+    "built_cells_with_site_period": 314806,
+    "exposed_cells_central": 865,
+    "exposed_fraction_central": 0.002747723995095392
+  },
+  "cells_exposed_under_either": 1050,
+  "cells_differing": 236,
+  "share_differing_of_exposed_either": 0.22476190476190477
+}

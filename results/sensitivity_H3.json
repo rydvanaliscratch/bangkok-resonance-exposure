@@ -1,0 +1,16 @@
+{
+  "asce_other": {
+    "cells_compared": 314806,
+    "cells_exposed_under_either": 1759,
+    "cells_flipped": 761,
+    "share_flipped": 0.4326321773735077,
+    "share_flipped_of_all_compared_cells": 0.0024173618037775647
+  },
+  "asce_mrf": {
+    "cells_compared": 314806,
+    "cells_exposed_under_either": 9577,
+    "cells_flipped": 9577,
+    "share_flipped": 1.0,
+    "share_flipped_of_all_compared_cells": 0.030421910637027247
+  }
+}
