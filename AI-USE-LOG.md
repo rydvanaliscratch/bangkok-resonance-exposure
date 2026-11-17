@@ -41,12 +41,13 @@ This log makes the answer easy and honest.
 | Data | Obtained the 2026 paper from its author; checked Fig 5 (overlay, two blind 20-marker checks, 15 removed detections); checked all Subedi values; downloaded the 2013 report | Downloaded the GHSL heights and 24,469 OSM buildings; ran scripts 1-3 and gate V2; districts file and 20-site check (in progress) | Found sources; wrote the scripts that read Fig 5 and the 2013 table |
 | Code and runs | Ran every script on his own computer and confirmed identical output | Ran scripts 1-3 and V2 | Wrote all analysis code and tests |
 | Correspondence | Wrote and sent the emails (one, 27 Oct, sent via Chrome by Claude with his approval of the exact text) | - | Drafted email texts on request |
-| Paper | Writes Methods, Results, half the Discussion | Writes Introduction, literature check, half the Discussion | Outlines and fact-checks only; no paper prose |
+| Paper | Writes Methods, Results, half the Discussion | Writes Introduction, literature check, half the Discussion | Outlines and fact-checks. From 17 Nov 2026: language editing (grammar) and fact-checking of drafts the authors wrote first; each change approved by the authors; no new arguments or whole paragraphs |
 
 ## What the paper's AI statement must cover (the authors write the wording)
 The statement must not be narrower than this log. It must mention: (1) the analysis code; (2) the scripts that extracted data
 from Fig 5 and from the 2013 site table, and the authors' checks of them; (3) help finding sources and drafting decision rules
-and reviews of the project; (4) that all text, interpretation and decisions are the authors'.
+and reviews of the project; (4) language editing and fact-checking of author-written drafts (from 17 Nov 2026);
+(5) that interpretation and decisions are the authors', and the text was drafted and approved by them.
 
 ## Earlier suggested statement (superseded 15 Nov 2026: too narrow, see above)
 
