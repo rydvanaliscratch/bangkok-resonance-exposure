@@ -5,7 +5,7 @@
 **Which parts of Bangkok have buildings whose natural sway period matches the period their own ground amplifies?**
 
 On 28 March 2025 the Mw 7.7 Mandalay earthquake shook Bangkok from about 1,000 km away. The city's soft-clay
-basin amplified long-period motion, with site periods from about 1 s to more than 6 s (Ornthammarath et al. 2025),
+basin amplified long-period motion, with site periods from about 1 s to more than 6 s (Ornthammarath et al. 2025, Bull. Earthq. Eng.),
 the range in which tall buildings sway. This repository estimates, cell by cell (100 m), where building period and
 site period coincide.
 
@@ -35,12 +35,16 @@ put inputs in `data/inputs/` (formats in **INPUTS.md**), run `python run_all.py`
 |---|---|
 | `src/resonance/` | config (every parameter), period formulas, grid, exposure maths |
 | `scripts/01…07` | pipeline steps, in order |
+| `scripts/08_osm_building_level.py` | building-level check with OpenStreetMap heights (exploratory, added after pre-registration) |
+| `scripts/digitise_fig5.py`, `scripts/extract_rdg2013_sites.py`, `scripts/make_districts.py` | read the V1 data from Fig 5 (private source), extract the 2013 site table, cut out Bangkok's 50 districts |
 | `gates/` | validation gates V1–V3 |
 | `data/inputs/` | hand-prepared inputs, each row cited (`templates/` has blank copies) |
 | `data/derived/` | GeoTIFFs produced by the scripts |
 | `results/`, `figures/` | numbers and figures in the paper, all script-generated |
 | `EQUATIONS.md` | every equation, its source, and where it is in the code |
 | `PREREGISTRATION.md`, `DECISIONS.md`, `AI-USE-LOG.md` | what was fixed in advance, every judgement call, AI use |
+| `PREREG-CHANGES.md` | every change made after the pre-registration, in one table |
+| `paper/` | outlines and drafts of the paper |
 | `CORRESPONDENCE.md` | every request for data or advice: who, when, what came back, what may be shared |
 | `tests/` | hand-checkable formula tests and an end-to-end run on synthetic data |
 
@@ -50,13 +54,14 @@ put inputs in `data/inputs/` (formats in **INPUTS.md**), run `python run_all.py`
 |---|---|---|
 | GHSL GHS-BUILT-H R2023A (European Commission, JRC) | CC BY 4.0 | not redistributed here; downloaded by `scripts/01` |
 | OpenStreetMap | ODbL | © OpenStreetMap contributors; files derived from OSM (`gate_v2_cells.csv`) are ODbL |
-| Site periods | per source | digitised from / supplied by published work, credited row by row |
+| Site periods | per source | Poovarodom, Chanpheng & Warnitchai (2013, TSRI report RDG5330026), 126 sites, extracted by script; Subedi et al. (2021, CC BY), 5 sites for gate V3; credited row by row |
+| District boundaries | see HDX page | Royal Thai Survey Department, via HDX (COD-AB Thailand) |
 | Our derived data (`data/derived/`, `results/`) | CC BY 4.0 | except OSM-derived files above |
 | Code | MIT | see LICENSE |
 
 ## Authors
 
-Rydvanali Yessimkhan (Chindamanee School, Bangkok) · Syed Muhammad Hamza Sohaib
+Rydvanali Yessimkhan (Chindamanee School, Bangkok) · Syed Muhammad Hamza Sohaib (Future World, Bahria Town, Karachi)
 
 ## Cite
 

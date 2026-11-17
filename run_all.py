@@ -22,6 +22,7 @@ STEPS = [
     ("scripts/05_resonance_index.py", None),
     ("scripts/06_sensitivity.py", None),
     ("scripts/07_figures.py", None),
+    ("scripts/08_osm_building_level.py", "data/inputs/osm_buildings.geojson"),   # exploratory, added after pre-registration
 ]
 
 
