@@ -1,4 +1,4 @@
-# Methods 2.1-2.2 (authors' text, approved 17 Nov 2026; language editing and fact-checking by Claude, see AI-USE-LOG.md)
+# Methods draft (authors' text; 2.1-2.3 approved 17 Nov 2026; language editing and fact-checking by Claude, see AI-USE-LOG.md)
 
 ## 2.1 Study design and pre-registration
 
@@ -15,3 +15,9 @@ Finally, this study is not a risk assessment and says nothing about individual b
 The study area was a box from 100.30° to 100.95° E and 13.48° to 14.00° N. It covers the 50 districts of the Bangkok Metropolis as well as the edges of neighbouring provinces [TBC: box check against the district file]. The area was divided into a grid of 100 m × 100 m cells. There was a total of 411,348 cells in the box, of which 314,806 were built cells, defined as cells with a GHSL building height (Section 2.3) of at least 0.5 m; cells below that count as unbuilt. All statistics were computed over built cells.
 
 The 50 districts come from Thailand’s official administrative boundaries (Royal Thai Survey Department), distributed by the UN’s Humanitarian Data Exchange (HDX) as the file tha_adm_rtsd_itos_20210121_SHP.zip, and were cut to Bangkok by a script [TBC: version date and licence, Hamza]. The coordinate system is WGS 84 / UTM zone 47N (EPSG:32647), which measures in metres; 100 m matches the resolution of the GHSL height data, which use a different map projection, so their heights were averaged onto our grid.
+
+## 2.3 Building heights
+
+Our satellite height data come from the data set GHS-BUILT-H, release R2023A, from the European Commission’s Joint Research Centre (JRC) (Pesaresi & Politis, 2023); it is free and open, and reuse is permitted if the source is acknowledged. This data set was built from two 30 m elevation maps (ALOS AW3D30 and NASA SRTM) and Sentinel-2 satellite images from 2017–2018, and it represents the year 2018. We used the ANBH layer (average net building height), which gives the average height over only the built-up part of each 100 m square, from tile R8_C28. We chose ANBH over the gross version (AGBH) because AGBH averages over the whole square, empty ground included, so tall buildings are diluted even more. The tile was downloaded by a script on 30 October 2026 and then averaged onto our grid (Section 2.2). As described for H2 (Section 2.1), we converted heights into storeys by dividing each cell’s average height by 3.2 m per storey. We also tried 3.0 m and 3.5 m to see whether our results depend on that choice. However, each cell’s height is an average, not the height of any individual building (see Section 2.9).
+
+<!-- Reference: Pesaresi, M., & Politis, P. (2023). GHS-BUILT-H R2023A - GHS building height, derived from AW3D30, SRTM30, and Sentinel2 composite (2018). European Commission, Joint Research Centre. doi:10.2905/85005901-3A49-48DD-9D19-6261354F56FE -->
