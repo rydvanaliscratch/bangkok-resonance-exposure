@@ -22,5 +22,7 @@
     34.8193244934082,
     44.89858322143554
   ],
+  "H1_districts": 50,
+  "H1_districts_holding_half_of_exposed_cells": 4,
   "hypothesis_status": "tested"
 }

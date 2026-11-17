@@ -11,3 +11,6 @@ data/inputs/measured_buildings.csv
 
 # Per-building V1 table contains values digitised from the private 2026 JEE paper (DECISIONS 2026-10-27): summary JSON only is public
 results/gate_v1.csv
+
+# Fig 5 left panel plots values digitised from the private 2026 JEE paper; not shared without permission (DECISIONS 2026-11-17)
+figures/fig5_validation.png
