@@ -31,6 +31,7 @@ Numbers that are RESULTS (counts, r values, verdicts) go in Results, not here.
 - Bangkok basin has peaks near 1, 3 and 6 s (cite Ornthammarath et al. 2023 Fig 9, NOT pers. comm.). Explain the two physically: ~1 s shallow soft clay; ~6 s deep basin sediments (bedrock ~500-900 m: Ornthammarath et al. 2025 BEE). [CORRESPONDENCE.md #1]
 - Peak used for the primary map and H1-H3: ~1 s, decided 10 Nov before any value entered; reasons (H2 band, formula's fitted range, cell averages). [DECISIONS.md 10 Nov]
 - Data (changed 15 Nov, before the main map): 126 microtremor-HVSR sites with a peak (of 149; 23 'No peak' left out) from Poovarodom, Chanpheng & Warnitchai 2013 (TSRI report RDG5330026, Tables 4.12 + 4.15), extracted by script (scripts/extract_rdg2013_sites.py); 20 random rows checked blind by Hamza. Earlier 5-site version (Subedi 2021) recorded in the log. [data/inputs/site_periods_points.csv; DECISIONS.md 15 Nov]
+- ONLY 19 of the 126 sites lie inside the study box; the other 107 are in surrounding provinces and shape the layer at the edges [DECISIONS.md 18 Nov]. Say both numbers.
 - Layer: linear interpolation inside the points' outline, no extrapolation; layer 0.49-0.74-1.02 s (min-median-max); covers the whole study box. [scripts/04_site_periods.py; DECISIONS.md 15 Nov]
 - Say openly: one value per site (so central = possible = robust); the studies disagree somewhat (Subedi's values are higher; Pornsopin et al. 2024 report 2-5 s for Bangkok). [DECISIONS.md 10 and 15 Nov]
 
@@ -56,7 +57,7 @@ Numbers that are RESULTS (counts, r values, verdicts) go in Results, not here.
 - A1 Ambient formula; real periods lengthen in strong shaking (direction: everyday matches shift in a quake; see 2.8).
 - A2 A cell-average height is not any building's height (V2: tall cells read about 1/3 of OSM; towers invisible to the map).
 - A3 Storey height 3.2 m (varied).
-- A4 Site layer from 5 points, nearly uniform, 21% coverage.
+- A4 Site layer: 126 sites, but only 19 inside the box, one value per site (UPDATED 18 Nov; the old '5 points, 21% coverage' is out of date).
 - A5 GHSL epoch 2018: towers built after 2018 are missing (fewer tall cells).
 - A6 OSM heights mostly levels x 3.2 m; OSM skewed to large central buildings.
 - A7 Soil treated as linear: no lengthening of the site period in strong shaking.
