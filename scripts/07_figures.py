@@ -93,7 +93,8 @@ def fig1(D, F):
         if T.size:
             ax.hist(T, bins=bins, histtype="step", lw=2, color=SERIES[name], label=f"Buildings: {LABEL[name]}",
                     weights=np.full(T.size, 1 / T.size))
-    s = Ts[~np.isnan(Ts)]
+    built = ~np.isnan(grid.read(D / f"period_{config.PRIMARY_FORMULA}.tif"))
+    s = Ts[built & ~np.isnan(Ts)]
     if s.size:
         ax.hist(s, bins=bins, histtype="step", lw=2, ls="--", color=INK, label="Site period",
                 weights=np.full(s.size, 1 / s.size))
@@ -210,18 +211,21 @@ def fig7(R, F):
 
 
 def v1_verdict_errors(R):
-    """Relative error (%) of the primary formula for each V1 verdict building, default chain reading
-    (CHAIN_RULE 'two_pairs': the four 205 m markers read as two buildings, taking each pair's longer marker)."""
+    """Errors (%) of the primary formula for the 8 V1 verdict buildings, ordered by height.
+    Returns a list of (height, [errors]). One error per building, except where the error depends on how the
+    four 205 m chain markers are paired (CHAIN_RULE 'two_pairs', all three pairings, DECISIONS 10 Nov):
+    the first chain building is always the 6.055 s marker; the second is 3.337 s in one pairing and 5.528 s in
+    the other two."""
+    col = f"relerr_{config.PRIMARY_FORMULA}"
     d = pd.read_csv(R / "gate_v1.csv")
-    v = d[d.in_verdict.astype(str) == "True"][["height_m", f"relerr_{config.PRIMARY_FORMULA}"]].values.tolist()
+    out = [(h, [e]) for h, e in d[d.in_verdict.astype(str) == "True"][["height_m", col]].values]
     ch = d[(d.v1_set == "unresolved_chain") & (d.height_m >= 150)].sort_values("T_measured_s", ascending=False)
     if len(ch) == 4:
-        # pairs (1st, 2nd) and (3rd, 4th) by period; longer marker of each pair = 1st and 3rd
-        for i in (0, 2):
-            r = ch.iloc[i]
-            v.append([r.height_m, r[f"relerr_{config.PRIMARY_FORMULA}"]])
-    v.sort(key=lambda t: t[0])
-    return np.array([e for _, e in v]) * 100
+        e = ch[col].values            # markers ordered 1st..4th by period
+        out.append((ch.height_m.iloc[0], [e[0]]))          # longest marker: its building in every pairing
+        out.append((ch.height_m.iloc[0] + 1e-6, sorted({e[1], e[2]})))   # 2nd building: 2nd or 3rd marker
+    out.sort(key=lambda t: t[0])
+    return [(h, np.array(es) * 100) for h, es in out]
 
 
 def fig5(R, F):
@@ -238,20 +242,34 @@ def fig5(R, F):
             # Only the authors' result is shown: % error of T = 0.019H for the 8 verdict buildings
             # (all >= 150 m), ordered by height but unlabelled. Measured periods and heights from the
             # private 2026 paper are NOT plotted (DECISIONS 17 Nov 2026, option B).
-            err = v1_verdict_errors(R)
-            x = np.arange(1, len(err) + 1)
+            rows = v1_verdict_errors(R)
             tol = config.V1_TOLERANCE * 100
             ax.axhspan(-tol, tol, color=GRID, alpha=0.6, lw=0)
             ax.axhline(0, color=INK, lw=0.8)
-            ok = np.abs(err) <= tol
-            ax.scatter(x[ok], err[ok], s=40, color=SERIES["thai_H"], zorder=3, label="within \u00b125%")
-            ax.scatter(x[~ok], err[~ok], s=40, color=EXPOSED, marker="X", zorder=3, label="outside \u00b125%")
-            ax.set_xticks(x)
-            ax.set_xlim(0.4, len(err) + 0.6)
+            lo_ok = hi_ok = 0
+            for i, (_, es) in enumerate(rows, start=1):
+                ok = np.abs(es) <= tol
+                if len(es) > 1:
+                    ax.plot([i, i], [es.min(), es.max()], color=MUTED, lw=1, ls=":")
+                for e, k in zip(es, ok):
+                    ax.scatter(i, e, s=40, zorder=3, color=SERIES["thai_H"] if k else EXPOSED,
+                               marker="o" if k else "X", facecolors="none" if len(es) > 1 and k else None)
+                lo_ok += int(ok.all()); hi_ok += int(ok.any())
+            n = len(rows)
+            need = int(np.ceil(config.V1_REQUIRED_FRACTION * n)) if hasattr(config, "V1_REQUIRED_FRACTION") else int(np.ceil(2 * n / 3))
+            ax.set_xticks(range(1, n + 1))
+            ax.set_xlim(0.4, n + 0.6)
             ax.set_xlabel("Building (all \u2265 150 m, ordered by height)")
             ax.set_ylabel("Error of T = 0.019H (%)")
-            ax.set_title(f"V1: {int(ok.sum())} of {len(err)} within \u00b125%", loc="left", color=INK)
-            ax.legend(frameon=False, fontsize=7, loc="lower left")
+            within = f"{lo_ok}\u2013{hi_ok}" if lo_ok != hi_ok else f"{lo_ok}"
+            ax.set_title(f"V1: {within} of {n} within \u00b125%\n(pass needs {need}) \u2192 FAIL"
+                         if hi_ok < need else f"V1: {within} of {n} within \u00b125%", loc="left", color=INK)
+            ax.set_ylim(-45, 50)
+            from matplotlib.lines import Line2D
+            ax.legend(handles=[Line2D([], [], marker="o", ls="", color=SERIES["thai_H"], label="within \u00b125%"),
+                               Line2D([], [], marker="X", ls="", color=EXPOSED, label="outside \u00b125%"),
+                               Line2D([], [], color=MUTED, ls=":", label="205 m chain: depends on pairing")],
+                      frameon=False, fontsize=7, loc="upper left", ncol=1)
         else:
             d = pd.read_csv(R / "gate_v2_cells.csv")
             ax.scatter(d.osm_mean_height_m, d.ghsl_height_m, s=10, color=SERIES["thai_H"], alpha=0.6)
@@ -259,7 +277,7 @@ def fig5(R, F):
             ax.plot([0, m], [0, m], color=INK, lw=1)
             ax.set_xlabel("OSM mean height in cell (m)")
             ax.set_ylabel("GHSL height (m)")
-            ax.set_title("V2: GHSL vs OSM heights", loc="left", color=INK)
+            ax.set_title("V2: GHSL vs OpenStreetMap heights\n(cells with \u2265 3 OSM buildings)", loc="left", color=INK)
         ax.grid(color=GRID, lw=0.5)
     fig.tight_layout()
     fig.savefig(F / "fig5_validation.png")
