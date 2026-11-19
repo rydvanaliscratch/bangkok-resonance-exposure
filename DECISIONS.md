@@ -77,6 +77,7 @@ reversed, add a new entry saying so.
 | 2026-11-18 | Rydvanali | Methods 2.4 (building periods) approved and added to paper/METHODS-DRAFT.md. Fact noted for Results/assumptions: 170,118 of 314,806 built cells (54%) have cell-average heights below the formula's fitted range (7 m); their periods (< 0.13 s) cannot fall in the resonance window | Writing progress |
 | 2026-11-19 | Rydvanali | Methods 2.5 (site periods) approved and added to paper/METHODS-DRAFT.md; states 126 sites used, 19 inside the study area; Hamza's 20-row check marked TBC | Writing progress |
 | 2026-11-19 | Rydvanali | Methods 2.6 approved (incl. how H1 assigns cells to districts: by cell centre; cells outside the 50 districts not counted). Placement review: content of 2.1-2.6 in the right sections; three overlaps listed for the style pass (in METHODS-DRAFT.md) | Writing progress |
+| 2026-11-19 | Rydvanali | Methods 2.7 (checks V1-V3: how each was done; pass marks left in 2.1) approved and added to paper/METHODS-DRAFT.md | Writing progress |
 | | | GHSL tile name + download date: see 30 Oct (R8_C28, Hamza) | |
 | | | Study-area bounding box confirmed against district file: YES, 17 Nov 2026. Hamza's districts.geojson (commit c5f6829): 50 districts, 50 unique names, all pcodes TH10; district extent 100.3279-100.9385 E, 13.4934-13.9552 N lies inside the box 100.30-100.95 E, 13.48-14.00 N (margins 0.012-0.045 deg) | |
 | | | Site-period source and digitising method: see 10 Nov (Subedi) and 15 Nov (Poovarodom 2013, extraction script + blind 20-site check) | |
