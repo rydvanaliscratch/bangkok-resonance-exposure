@@ -1,4 +1,4 @@
-# Methods draft (authors' text; 2.1-2.3 approved 17 Nov 2026, 2.4 approved 18 Nov 2026, 2.5-2.7 approved 19 Nov 2026, 2.8-2.9 approved 20 Nov 2026; language editing and fact-checking by Claude, see AI-USE-LOG.md)
+# Methods draft (authors' text; 2.1-2.3 approved 17 Nov 2026, 2.4 approved 18 Nov 2026, 2.5-2.7 approved 19 Nov 2026, 2.8-2.10 approved 20 Nov 2026; language editing and fact-checking by Claude, see AI-USE-LOG.md)
 
 ## 2.1 Study design and pre-registration
 
@@ -64,5 +64,11 @@ There were four analyses added after pre-registration. Each was decided and logg
 - **A6.** We assumed OSM heights are correct (building-level check). In reality, 94% come from floor counts × 3.2 m, and OSM favours large central buildings. The building-level counts therefore describe mapped buildings only, not all of Bangkok.
 - **A7.** We assumed the ground behaves the same in strong shaking. In reality, the soft clay softens in strong shaking, so the site period also gets longer. Since both periods get longer, the effect on R can go either way.
 - **A8.** We assumed the formula works outside its fitted range (7–142 m). In reality, 54% of built cells are below 7 m, which is harmless (Section 2.4), and V1 tested the formula on towers above 142 m (Section 2.7). For towers, the formula’s periods are probably too short: every V1 failure was a tower swaying more slowly than predicted (see Results).
+
+## 2.10 Software, reproducibility and AI use
+
+We used Python 3.11.17 with the packages NumPy, pandas, SciPy, Matplotlib, rasterio, GeoPandas, pyproj and Shapely. To check that the code works, four automated tests run the whole pipeline on made-up data with known answers; all of them pass. One script (`run_all.py`) runs every step in order. All code, the pre-registration (tag v0.1-prereg), the decision log and the table of changes are in a public GitHub repository [TBC: link at release], archived on Zenodo [TBC: DOI]. The values read from Fig. 5 of Poovarodom et al. (2026) are kept private, because the paper is copyrighted and we promised the author not to share it; only our summary results are shared. All other inputs are openly or freely available: GHSL, OSM (under the ODbL licence), the HDX boundaries [TBC: licence] and the 2013 TSRI report.
+
+The analysis code was written with an AI coding assistant (Claude, Anthropic). To check it, the authors ran every script themselves, re-derived all 13 equations by hand and ran the automated tests. The scripts that read the Fig. 5 dots and the 2013 site tables were also written with the AI assistant; the authors checked them by hand (Section 2.7: 20 dots; Section 2.5: 20 rows [TBC]). The AI assistant also helped with finding sources, drafting options for decisions (the authors made every decision), reviewing the project, and language editing and fact-checking of drafts the authors wrote first. All decisions and interpretation were the authors’, the text was drafted by the authors, and every AI edit was approved by them.
 
 <!-- STYLE PASS TO-DO (after 2.10): split long paragraphs (2.1, 2.4, 2.5); key equations on their own numbered lines; plainer scientific wording for casual phrases; 'one author (S.M.H.S.)' instead of 'Hamza'; vary 'This study' openings in 2.1; remove overlaps: 'averaged onto our grid' keep in 2.2 only, storey heights 3.0/3.5 keep in 2.6 only, '12 October' keep in 2.1 only; 2.7 must not repeat the pass marks given in 2.1. -->
