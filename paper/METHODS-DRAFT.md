@@ -1,4 +1,4 @@
-# Methods draft (authors' text; 2.1-2.3 approved 17 Nov 2026, 2.4 approved 18 Nov 2026, 2.5-2.7 approved 19 Nov 2026; language editing and fact-checking by Claude, see AI-USE-LOG.md)
+# Methods draft (authors' text; 2.1-2.3 approved 17 Nov 2026, 2.4 approved 18 Nov 2026, 2.5-2.7 approved 19 Nov 2026, 2.8 approved 20 Nov 2026; language editing and fact-checking by Claude, see AI-USE-LOG.md)
 
 ## 2.1 Study design and pre-registration
 
@@ -47,5 +47,11 @@ To compare the building and the ground, we computed the ratio R = T_building ÷ 
 **V3.** The stations used for this check were the five microtremor sites of Subedi et al. (2021), which measured the same ~1 s peak but come from a different study with different instruments and were not used to build the layer. Only four could be compared, because one site (AIT) lies outside the study area and so has no layer value. At each station, the layer’s value was compared with the station’s measured period.
 
 <!-- References: Poovarodom et al. (2026), J. Earthq. Eng., doi:10.1080/13632469.2026.2676969. OpenStreetMap contributors (2026), ODbL. Clopper & Pearson (1934). Efron (1979). -->
+
+## 2.8 Analyses added after pre-registration
+
+There were four analyses added after pre-registration. Each was decided and logged before its numbers were computed, and none is used for H1–H3 or the checks. (i) We looked at buildings one by one because the 100 m cell averages reach only 71 m, so the map cannot “see” towers. We therefore used the 24,469 OpenStreetMap buildings from V2: each building’s period is 0.019 × its own height, with the same 0.80–1.25 window (decided on 10 November). A limitation is that OSM covers only tagged buildings, skewed towards large central ones, and 94% of heights come from floor counts × 3.2 m. The results are therefore reported as counts only, and no single building is named. (ii) The buildings were also compared with the deep-basin peak, using the published range of 4.0–7.6 s (Pananont et al., 2026; [TBC: second source for 7.6 s]) and a central value of 6.0 s. A 6 s cell map was not drawn, because no cell average comes close to the 253–395 m needed (Section 2.5). (iii) To represent strong shaking during an earthquake, every building’s period was multiplied by 1.30 (decided on 10 November). Yamanaka et al. (2025) found that tower periods during the 28 March 2025 earthquake were about 30% longer than the formula; 1.30 is their typical value, not the maximum. (iv) [Sentence citing a personal communication; content withheld until the sender permits it to be shared.] The result for all buildings in that figure (not only those ≥ 150 m) is therefore reported as a secondary result. The verdict stays on the pre-decided ≥ 150 m set. Table X, the table of changes after pre-registration, lists every change with its date and reason.
+
+<!-- References: Pananont et al. (2026), Seismol. Res. Lett., doi:10.1785/0220250388. Yamanaka et al. (2025), TSER2025 [exact title TBC]. NZ delegation TSER2025 [TBC]. -->
 
 <!-- STYLE PASS TO-DO (after 2.10): split long paragraphs (2.1, 2.4, 2.5); key equations on their own numbered lines; plainer scientific wording for casual phrases; 'one author (S.M.H.S.)' instead of 'Hamza'; vary 'This study' openings in 2.1; remove overlaps: 'averaged onto our grid' keep in 2.2 only, storey heights 3.0/3.5 keep in 2.6 only, '12 October' keep in 2.1 only; 2.7 must not repeat the pass marks given in 2.1. -->
