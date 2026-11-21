@@ -20,9 +20,10 @@ city-wide building–site resonance map has been published for Bangkok". Never "
 - Discussed for the 2025 event: Ismail et al. (2025), E3S Web Conf. ICDMM2025 09003. They claim the Chatuchak
   collapse was partly due to resonance; official investigations found design/construction flaws (Nation Thailand,
   27 Dec 2025). Mention only as their claim, if at all.
-- Not opened by either session: Jirasakjamroonsri et al. (2018, Bull. Eng. Geol. Environ. 78:1327-1343);
-  Poovarodom & Jirasakjamroonsri (2015); Ornthammarath et al. (2023). Hamza: skim these three abstracts for any
-  building overlay (10 min).
+- Abstracts to skim for any building overlay (Hamza, look-ups A2-A3): 'Seismic site characteristics of shallow
+  sediments in the Bangkok Metropolitan Region' (Bull. Eng. Geol. Environ. 2018, 78:1327-1343,
+  doi:10.1007/s10064-017-1220-3); Ornthammarath et al. (2023), doi:10.1186/s40677-023-00259-0. Also VERIFIED as a
+  ground-only study: Poovarodom & Jirasakjamroonsri (2016), Science & Technology Asia 21(3):59-69 (20 sites; no buildings).
 
 ## 3b. Where does the 0.80-1.25 window come from?
 **Answer: no primary source found; it is a convention. Methods 2.6 now says so** and cites two VERIFIED examples:
@@ -68,3 +69,11 @@ city-wide building–site resonance map has been published for Bangkok". Never "
   as FIRST author -> "Poovarodom et al. (2026)" stays.
 - Hamza's session wrote "Pinzón 2019", "Matera 2020", "Bangladesh DMDP" etc. from abstracts/snippets only: listed above
   as not verified.
+
+## Task 4b (Hamza's 20-row check), 21 Nov: 20 of 20 rows agree exactly with the script. Extraction confirmed.
+
+## Hamza's look-ups (A1-A3)
+(Hamza: type your answers here)
+
+## Reference fixes
+(Hamza: type here, or 'all OK')
