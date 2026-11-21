@@ -55,5 +55,5 @@ and reviews of the project; (4) language editing and fact-checking of author-wri
 > against hand calculations and tests; the text and interpretation are the authors' own.
 
 ## Other AI tools (added 21 Nov 2026)
-- Hamza (S.M.H.S.) reported via Rydvanali on 21 Nov 2026: he used **Gemini (Google)** for his 9 Nov DECISIONS.md line (the one ending '[cite: 1]') and 'for everything else' [TBC: exactly which of his tasks, e.g. scripts 1-3 / V2 runs, commit messages, the districts file, task write-ups]. The paper's AI statement must name Gemini as well as Claude.
+- Hamza (S.M.H.S.) reported via Rydvanali on 21 Nov 2026: he used **Gemini (Google)** for his 9 Nov DECISIONS.md line (the one ending '[cite: 1]') and, clarified on 21 Nov, for help installing Miniforge (the Python environment). Gemini did no research, analysis or paper writing. The paper's AI statement must name Gemini as well as Claude.
 
