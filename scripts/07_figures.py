@@ -82,10 +82,12 @@ def fig1(D, F):
     """The whole argument on one axis: amplified band vs building and site periods."""
     Ts = grid.read(D / "site_T.tif")
     fig, ax = plt.subplots(figsize=(6.5, 3.2))
-    lo, hi = config.AMPLIFIED_BAND_S
-    ax.axvspan(lo, hi, color="#eaeef2", zorder=0)
-    ax.text(np.sqrt(lo * hi), 1.02, f"band amplified in 2025 ({lo:g}\u2013{hi:g} s)", transform=ax.get_xaxis_transform(),
-            ha="center", color=MUTED)
+    for lo, hi in config.AMPLIFIED_BANDS_S:
+        ax.axvspan(lo, hi, color="#eaeef2", zorder=0)
+        ax.text(np.sqrt(lo * hi), 1.02, f"{lo:g}\u2013{hi:g} s", transform=ax.get_xaxis_transform(),
+                ha="center", color=MUTED)
+    ax.text(0.99, 1.09, "grey: bands amplified in Bangkok, 28 Mar 2025", transform=ax.transAxes,
+            ha="right", color=MUTED, fontsize=7)
     bins = np.logspace(-1.3, 1.1, 60)
     for name in ("thai_H", "asce_other"):
         T = grid.read(D / f"period_{name}.tif")
@@ -218,8 +220,15 @@ def v1_verdict_errors(R):
     the other two."""
     col = f"relerr_{config.PRIMARY_FORMULA}"
     d = pd.read_csv(R / "gate_v1.csv")
-    out = [(h, [e]) for h, e in d[d.in_verdict.astype(str) == "True"][["height_m", col]].values]
-    ch = d[(d.v1_set == "unresolved_chain") & (d.height_m >= 150)].sort_values("T_measured_s", ascending=False)
+    if "in_verdict" in d.columns:
+        base = d[d.in_verdict.astype(str) == "True"]
+    else:                                    # older or synthetic V1 tables: every row is a verdict row
+        base = d
+    out = [(h, [e]) for h, e in base[["height_m", col]].values]
+    if "v1_set" in d.columns:
+        ch = d[(d.v1_set == "unresolved_chain") & (d.height_m >= 150)].sort_values("T_measured_s", ascending=False)
+    else:
+        ch = d.iloc[0:0]
     if len(ch) == 4:
         e = ch[col].values            # markers ordered 1st..4th by period
         out.append((ch.height_m.iloc[0], [e[0]]))          # longest marker: its building in every pairing

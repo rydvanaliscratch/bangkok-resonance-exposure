@@ -46,8 +46,10 @@ RESONANCE_WINDOW = (0.80, 1.25)
 SENSITIVITY_WINDOWS = [(0.90, 1.11), (0.85, 1.18), (0.80, 1.25), (0.75, 1.33), (0.70, 1.43)]
 SENSITIVITY_STOREY_HEIGHTS_M = [3.0, 3.2, 3.5]
 
-# Amplified band reported for the 2025 event (Ornthammarath et al. 2025): 1 to >6 s.
-AMPLIFIED_BAND_S = (1.0, 6.0)
+# Period bands amplified in Bangkok in the 2025 event: "all recorded response spectra in Bangkok show long period
+# soil amplification within the period range of 1-3 s and 5-7 s" (Ornthammarath et al. 2025b, Bull. Earthq. Eng.,
+# doi:10.1007/s10518-025-02295-7, Section 5). Corrected 21 Nov 2026 (was one band 1-6 s, unsourced).
+AMPLIFIED_BANDS_S = [(1.0, 3.0), (5.0, 7.0)]
 
 # ---------------------------------------------------------------- site periods
 # Used only by the fallback method T = 4H/Vs when no site-period map is available.

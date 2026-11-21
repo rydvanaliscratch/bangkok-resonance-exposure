@@ -56,4 +56,5 @@ and reviews of the project; (4) language editing and fact-checking of author-wri
 
 ## Other AI tools (added 21 Nov 2026)
 - Hamza (S.M.H.S.) reported via Rydvanali on 21 Nov 2026: he used **Gemini (Google)** for his 9 Nov DECISIONS.md line (the one ending '[cite: 1]') and, clarified on 21 Nov, for help installing Miniforge (the Python environment). Gemini did no research, analysis or paper writing. The paper's AI statement must name Gemini as well as Claude.
+- 21 Nov 2026: Hamza also used **Claude (his own account)** for the literature search 3a-3e (report pasted by Rydvanali). Its findings were cross-checked by Claude in Rydvanali's session; one error found (it named the 2026 JEE paper 'Ko et al.'; the PDF shows Poovarodom as first author). Final record: paper/LITERATURE-CHECK.md. The AI statement must mention AI-assisted literature searching, with sources checked by the authors.
 
