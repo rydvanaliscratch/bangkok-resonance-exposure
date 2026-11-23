@@ -94,3 +94,9 @@ A3: no
 
 all OK
 
+## Claude's check of A1-A3 and corrections caught on 23 Nov
+
+* A1 VERIFIED: Pananont, Pholsonda, Pornsopin, Furlong, Hayashi, Muangnoi, Prasertwongphilai (2026). Observed H/V responses across Thailand from the 2025 Mw 7.7 Myanmar earthquake: implications for geologically controlled seismic hazard. Seismol. Res. Lett. 97(3):1681-1696, doi:10.1785/0220250388. Abstract: Bangkok basin T0 about 4-7 s. Do NOT confuse with Pananont et al. (2025), SRL 96(6):3409-3420, doi:10.1785/0220250142 (microtremor arrays: 0.8-1.2 s and 2-5 s). A2, A3: 'no' confirmed.
+* Stolte, Miranda, Baird, Bhatta, Bothara, Sim, Hogan (2026), NZ reconnaissance final report rev. 1.0 (17 Jun 2026), Sec. 5 p. 34: basin period 6.7-7.8 s at the visited building sites. VERIFIED.
+* Pornsopin et al. (2024) Sec. 3.1: Bangkok and Pathum Thani 0.2-0.5 Hz (= 2-5 s; the conversion is ours). VERIFIED.
+* Corrections to Claude's task-B notes (21 Nov): Poovarodom et al. 2004 '400 km' refers to Mexico City 1985 (Bangkok: 2003 tremors 850-1,000 km away); Poovarodom et al. 2026 re-measured 12 buildings (50-214 m) after the quake, not 112; Yamanaka et al. text has no '300 m, 6.5 s' (heights 87-315 m; one tower 6.9 s average); rooftop-pool spills are in Yamanaka et al., not Warnitchai; Poovarodom & Jirasakjamroonsri 2016: high DESIGN spectral accelerations 0.5-4 s, not measured amplification. Nation Thailand 27 Dec 2025 gives no storey count or district (Khaosod English 31 Mar 2025: 33 storeys, 137 m, Chatuchak). Full table: paper/INTRODUCTION-CHECK.md.
