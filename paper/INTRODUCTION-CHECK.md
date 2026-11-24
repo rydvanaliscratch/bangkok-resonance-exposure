@@ -123,3 +123,22 @@ Ornthammarath et al. (2025a) and Poovarodom et al. (2026), PDFs in data/private/
 DECISIONS 10 Nov; Poovarodom & Jirasakjamroonsri (2016) abstract; Pornsopin et al. (2024) full text Sec. 3.1; Poovarodom et al. (2004) WCEE PDF;
 Gangone et al. (2023) abstract; Keçeli & Cevher (2018) per LITERATURE-CHECK 3b; Stolte et al. (2026) final report; Pananont et al. (2025, 2026) publisher pages;
 Jirasakjamroonsri et al. (2018) abstract. Text-only checks: values that appear only in figures could not be checked.
+
+
+## Applied on 24 Nov 2026 (approved by Rydvanali; Hamza's approval pending)
+
+Rydvanali approved changes 1-28, the decisions D1 = A (Khaosod English), D2-D4 = delete, D5 = yes, D6 = delete, and asked Claude to fix the
+three weak spots (paragraph 3 too long, total over 800 words, an abrupt jump at the end of paragraph 2). The extra changes were cuts and
+linking words only: no new facts or arguments. Result: 798 words (paragraph 3: 270 -> 241). The original stays in git (commit ff3e339).
+
+| # | S | Type | Change | Why |
+|---|---|---|---|---|
+| 29 | 14 | C/G | each citation moved next to its own fact; "showing" -> "showed that" | needed once the "300 m" clause was deleted |
+| 30 | 6 | cut | "~~The city of~~ Bangkok lies…" | shorter |
+| 31 | 9 | link | "**This matters because of resonance, which happens** when…" (was "Resonance happens when…") | joins the 2025 bands to the resonance definition |
+| 32 | 11 | cut | "…which our primary map uses**; an earlier study recorded** 0.68–0.86 s at five sites (Subedi et al., 2021)~~ and high design spectral accelerations between 0.5 and 4 s at 20 sites (Poovarodom & Jirasakjamroonsri, 2016)~~." | least relevant fact in the paragraph (design shaking, not a site period). **Poovarodom & Jirasakjamroonsri (2016) is no longer cited in the Introduction or Methods -> remove it from the reference list** |
+| 33 | 12 | cut | "~~Deeper beneath the surface of the city itself~~ **Deeper down**, the basin…" | shorter |
+| 34 | 13 | link/cut | "~~On the building side, a building's natural period is estimated from its height~~ **Building periods, in turn, are estimated from height**:" | moves from ground to buildings without a list feel |
+| 35 | 14 | link/cut | "~~Internet videos of the 28 March 2025 earthquake~~ **However, videos of the 2025 earthquake** showed…" | marks the contrast with the everyday formula |
+
+References now cited in the Introduction that are new: Khaosod English (2025); Stolte et al. (2026). Dropped: Poovarodom & Jirasakjamroonsri (2016).
