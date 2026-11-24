@@ -1,4 +1,4 @@
-# 3. Results (authors' text; 3.1 approved 20 Nov 2026, 3.2 approved 24 Nov 2026; language editing and fact-checking by Claude, see AI-USE-LOG.md)
+# 3. Results (authors' text; 3.1 approved 20 Nov 2026, 3.2 and 3.3 approved 24 Nov 2026; language editing and fact-checking by Claude, see AI-USE-LOG.md)
 
 ## 3.1 V1: the formula against measured towers
 
@@ -7,3 +7,7 @@ Eight buildings 150 m or taller were tested, with a pass mark of at least 2/3 wi
 ## 3.2 V2: satellite heights against OpenStreetMap
 
 We compared 1,540 cells of 100 m, each with at least three OSM buildings that have a height; the criterion of at least 30 cells was therefore met (Fig. 5, right). The analysis gave Pearson r = 0.41 (95% interval 0.36–0.46) and Spearman ρ = 0.51 (0.46–0.55). Both measure how closely the two sets of heights rise and fall together (1 = perfectly, 0 = not at all), so the relationship is moderate. On average, the satellite height minus the OSM height was +3.9 m (3.2–4.4 m), and the median ratio of satellite to OSM height was 1.34 (1.31–1.37), so the satellite read a typical cell about a third taller. The difference was not the same for low and tall cells. Grouped by OSM height, the median satellite and OSM heights were: 0–10 m (667 cells), 12.4 vs 6.9 m; 10–20 m (709), 17.1 vs 13.4 m; 20–40 m (123), 25.4 vs 26.0 m; 40–80 m (30), 29.1 vs 50.9 m; and 80 m or more (11), 35.4 vs 110.0 m. The satellite therefore read low cells too high and tall cells far too low; the tallest OSM cell, 158 m, was read as 42.7 m. OSM covers only buildings that someone has tagged, and these lean towards tall, central buildings; 94% of OSM heights come from floor counts × 3.2 m (Section 2.7). The satellite, in contrast, averages everything built in the cell. The difference is therefore between these two measures, not a pure satellite error.
+
+## 3.3 V3: the site-period layer against independent stations
+
+Five stations were available, but AIT lies outside our study area (Fig. 3), so the map has no value there; this left four stations. At three of them, the map was within ±25% of the measured period: CU, 0.73 s against the station's 0.79 s (−8%); KU, 0.64 s against 0.68 s (−5%); and TMD, 0.69 s against 0.85 s (−19%). Only MU was outside the ±25% limit: the map gave 0.64 s against the station's 0.86 s (−25.1%). Ultimately, three of four stations agreed, but the criterion required every station, so it was not met. The map's periods were lower than the stations' at all four. As the pre-registration requires, the map was not changed or adjusted to fit the check (Section 2.1).
