@@ -1,4 +1,4 @@
-# 3. Results (authors' text; 3.1 approved 20 Nov 2026, 3.2 and 3.3 approved 24 Nov 2026, 3.4-3.6 approved 25 Nov 2026; language editing and fact-checking by Claude, see AI-USE-LOG.md)
+# 3. Results (authors' text; 3.1 approved 20 Nov 2026, 3.2 and 3.3 approved 24 Nov 2026, 3.4-3.6 approved 25 Nov 2026, site-layer-raised result added 25 Nov 2026; language editing and fact-checking by Claude, see AI-USE-LOG.md)
 
 ## 3.1 V1: the formula against measured towers
 
@@ -21,6 +21,8 @@ H1 was supported. Of the 999 exposed cells, 886 lay inside Bangkok's 50 district
 ## 3.5 Baseline and sensitivity
 
 The pre-registered baseline, which used one site period (0.74 s) everywhere, gave 865 exposed cells, against 999 with the map. The ground map therefore changed which cells were exposed, not only how many: of the 1,050 cells exposed under at least one of the two versions, 236 (22%) were exposed under only one, so about one exposed cell in five differed between the two versions. The count depended on the window: 449 cells (0.14%) for the narrowest window, 0.90–1.11; 705 for 0.85–1.18; 999 (0.32%) for ours, 0.80–1.25; 1,378 for 0.75–1.33; and 1,879 (0.60%) for the widest, 0.70–1.43 (Fig. 6). With the same window, the storey formula, Eq. (2), gave 2,045, 1,633 or 1,163 cells for storey heights of 3.0, 3.2 or 3.5 m; Eq. (3) gave 1,758 (0.56%); and Eq. (4) gave 8,578 (2.7%), about 8.6 times our count.
+
+With the site layer raised to match the V3 stations (Section 2.8, v), the count fell to 516 exposed cells (0.16%), against 999, and 442 cells were exposed in both versions. The exposed cells had average heights of 35, 40 and 52 m (5th, 50th and 95th percentiles), and 12.0% of them were 15–40 storeys. Inside Bangkok, half of the 468 exposed cells lay in three districts (Vadhana, Pathum Wan and Khlong Toei).
 
 ## 3.6 Single buildings (added after pre-registration)
 

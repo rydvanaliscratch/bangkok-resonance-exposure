@@ -86,7 +86,7 @@ Only buildings 150 m or taller count for the V1 verdict. Equation (1) was fitted
 
 ## 2.8 Analyses added after pre-registration
 
-Four analyses were added after pre-registration. Each was decided and logged before its numbers were computed, and none is used for H1–H3 or the checks.
+Five analyses were added after pre-registration. Each was decided and logged before its numbers were computed, and none is used for H1–H3 or the checks.
 
 (i) *Building-level check.* Because the 100 m cell averages reach only 71 m, the map cannot resolve individual towers. We therefore used the 24,469 OSM buildings from V2: each building’s period is Eq. (1) applied to its own height, with the same window, Eq. (6) (decided on 10 November). A limitation is that OSM covers only tagged buildings, skewed towards large central ones, and 94% of heights come from floor counts × 3.2 m. The results are therefore reported as counts only, and no single building is named.
 
@@ -95,6 +95,8 @@ Four analyses were added after pre-registration. Each was decided and logged bef
 (iii) *Shaking during an earthquake.* To represent strong shaking, every building’s period was multiplied by 1.30 (decided on 10 November). Yamanaka et al. (2025) found that most tower periods estimated from videos of the 28 March 2025 earthquake were longer than Eq. (1), with a regression through them about 30% above it; we used 1.30 as this typical value, not a maximum.
 
 (iv) *Secondary V1 result.* [Sentence citing a personal communication; content withheld until the sender permits it to be shared.] The result for all 47 buildings that could be read separately in that figure (not only those ≥ 150 m; the 205 m chain and the ambiguous 142–150 m band were excluded) is therefore reported as a secondary result. The verdict stays on the pre-decided ≥ 150 m set.
+
+(v) *Site layer raised.* Because V3 found the layer lower than the station at all four stations, every site period was multiplied by k = 1.18, the mean station-to-layer ratio, and the main-map counts were repeated. This rule was set on 25 November 2026, before the analysis was run, and the result is not used for H1–H3.
 
 Table X lists every change made after pre-registration, with its date and reason.
 
