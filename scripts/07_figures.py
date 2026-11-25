@@ -71,8 +71,10 @@ def read_points(path):
     return pd.read_csv(path, comment="#")
 
 
-def map_axes(ax, title):
-    ax.set_title(title, loc="left", color=INK)
+def map_axes(ax, title=""):
+    # JHSS: figures carry no titles (captions say what is shown); only panel letters are drawn.
+    if title:
+        ax.set_title(title, loc="left", color=INK)
     ax.set_xlabel("Easting (km, UTM 47N)")
     ax.set_ylabel("Northing (km)")
     ax.set_aspect("equal")
@@ -142,7 +144,7 @@ def fig3(D, F):
             ax.annotate(n, (xi, yi), xytext=(4, 4), textcoords="offset points", fontsize=7, color=INK)
     e = extent()
     ax.set_xlim(e[0], e[1]); ax.set_ylim(e[2], e[3])
-    map_axes(ax, "Site period (~1 s peak, microtremor measurements)")
+    map_axes(ax)
     ax.legend(frameon=True, fontsize=7, loc="lower left", framealpha=0.9)
     cb = fig.colorbar(im, ax=ax, shrink=0.8)
     cb.set_label("Site period (s)")
@@ -165,18 +167,17 @@ def fig4(D, F):
         draw_districts(ax, d, lw=0.35 if not zoom else 0.6)
         if zoom:
             ax.set_xlim(ZOOM_KM[0], ZOOM_KM[1]); ax.set_ylim(ZOOM_KM[2], ZOOM_KM[3])
-            map_axes(ax, "(b) Central Bangkok (zoom of the box in a)")
+            map_axes(ax, "(b)")
         else:
             e = extent()
             ax.set_xlim(e[0], e[1]); ax.set_ylim(e[2], e[3])
             x0, x1, y0, y1 = ZOOM_KM
             ax.plot([x0, x1, x1, x0, x0], [y0, y0, y1, y1, y0], color=INK, lw=1, ls="--")
-            map_axes(ax, "(a) Whole study area")
+            map_axes(ax, "(a)")
     from matplotlib.patches import Patch
     axes[0].legend(handles=[Patch(color=EXPOSED, label=f"In resonance, {lo} \u2264 R \u2264 {hi} ({n_exp} cells)"),
                             Patch(color=BASE, label="Built, not in resonance")],
                    frameon=True, fontsize=7, loc="lower left", framealpha=0.9)
-    fig.suptitle(f"Cells where building and site periods match (T = 0.019H, 100 m cells)", x=0.06, ha="left", color=INK)
     fig.tight_layout()
     fig.savefig(F / "fig4_resonance_index.png")
     plt.close(fig)
@@ -205,8 +206,6 @@ def fig7(R, F):
     ax2.set_ylim(0, 100)
     ax2.set_ylabel("Cumulative share (%)")
     ax2.spines["right"].set_visible(True)
-    ax.set_title(f"Districts with cells in resonance: {k} of 50 hold half "
-                 f"({int(tot)} cells inside Bangkok; {50 - len(d)} districts have none)", loc="left", color=INK, fontsize=8)
     ax.grid(axis="y", color=GRID, lw=0.5)
     fig.savefig(F / "fig7_districts.png")
     plt.close(fig)
@@ -271,8 +270,7 @@ def fig5(R, F):
             ax.set_xlabel("Building (all \u2265 150 m, ordered by height)")
             ax.set_ylabel("Error of T = 0.019H (%)")
             within = f"{lo_ok}\u2013{hi_ok}" if lo_ok != hi_ok else f"{lo_ok}"
-            ax.set_title(f"V1: {within} of {n} within \u00b125%\n(pass needs {need}) \u2192 FAIL"
-                         if hi_ok < need else f"V1: {within} of {n} within \u00b125%", loc="left", color=INK)
+            ax.set_title("(a)", loc="left", color=INK)   # verdict ({within} of {n}, pass needs {need}) is in the caption
             ax.set_ylim(-45, 50)
             from matplotlib.lines import Line2D
             ax.legend(handles=[Line2D([], [], marker="o", ls="", color=SERIES["thai_H"], label="within \u00b125%"),
@@ -286,7 +284,7 @@ def fig5(R, F):
             ax.plot([0, m], [0, m], color=INK, lw=1)
             ax.set_xlabel("OSM mean height in cell (m)")
             ax.set_ylabel("GHSL height (m)")
-            ax.set_title("V2: GHSL vs OpenStreetMap heights\n(cells with \u2265 3 OSM buildings)", loc="left", color=INK)
+            ax.set_title("(b)", loc="left", color=INK)
         ax.grid(color=GRID, lw=0.5)
     fig.tight_layout()
     fig.savefig(F / "fig5_validation.png")
@@ -321,7 +319,7 @@ def main():
     D, F, R = config.DERIVED, config.FIGURES, config.RESULTS
     fig1(D, F)
     fig_map(grid.read(D / f"period_{config.PRIMARY_FORMULA}.tif"), F / "fig2_building_period.png",
-            "Estimated building period, T = 0.019H (100 m cell averages)", "Period (s)", norm=LogNorm())
+            "", "Period (s)", norm=LogNorm())
     fig3(D, F)
     fig4(D, F)
     fig5(R, F)

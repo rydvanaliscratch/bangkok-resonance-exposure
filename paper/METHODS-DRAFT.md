@@ -52,7 +52,7 @@ Equation (2) is the storey form from the same paper (Ornthammarath et al., 2025a
 
 ## 2.5 Site periods
 
-The ground beneath Bangkok has period peaks near 1, 3 and 6 s (Ornthammarath et al., 2023, Fig. 9). The ~1 s peak comes from the shallow soft clay; the longer peaks come from the deep basin sediments. We used the ~1 s peak for the main map and for H1–H3. We decided this on 10 November 2026, before any site-period value was entered, for two reasons: (a) the pre-registered H2 band of 15–40 storeys only makes sense near a 1–2 s site period; and (b) under Eq. (1), a 6 s peak would need cell-average heights of 253–395 m, far above the tallest cell average of 71 m.
+Earthquake recordings in the Bangkok basin show a main peak at long periods, about 5–7.5 s, and smaller peaks between 0.5 and 2 s (Ornthammarath et al., 2023, Fig. 9). The ~1 s peak comes from the shallow soft clay; the long-period peak comes from the deep basin sediments. We used the ~1 s peak for the main map and for H1–H3. We decided this on 10 November 2026, before any site-period value was entered, for two reasons: (a) the pre-registered H2 band of 15–40 storeys only makes sense near a 1–2 s site period; and (b) under Eq. (1), a 6 s peak would need cell-average heights of 253–395 m, far above the tallest cell average of 71 m.
 
 The site-period values come from microtremor measurements (recordings of the ground’s small everyday vibrations) reported by Poovarodom, Chanpheng & Warnitchai (2013), a Thailand Science Research and Innovation (TSRI) report, project RDG5330026. The report lists 149 sites; 23 showed no clear peak and were left out, leaving 126. Only 19 of these lie inside the study area; the other 107 are in surrounding provinces. A script read the coordinate and period tables of the report (Tables 4.12 and 4.15), and one author (S.M.H.S.) checked 20 random rows against the report by hand, without seeing the script’s values; all 20 agreed exactly (coordinates and periods).
 
@@ -94,7 +94,7 @@ Four analyses were added after pre-registration. Each was decided and logged bef
 
 (iii) *Shaking during an earthquake.* To represent strong shaking, every building’s period was multiplied by 1.30 (decided on 10 November). Yamanaka et al. (2025) found that most tower periods estimated from videos of the 28 March 2025 earthquake were longer than Eq. (1), with a regression through them about 30% above it; we used 1.30 as this typical value, not a maximum.
 
-(iv) *Secondary V1 result.* [Sentence citing a personal communication; content withheld until the sender permits it to be shared.] The result for all buildings in that figure (not only those ≥ 150 m) is therefore reported as a secondary result. The verdict stays on the pre-decided ≥ 150 m set.
+(iv) *Secondary V1 result.* [Sentence citing a personal communication; content withheld until the sender permits it to be shared.] The result for all 47 buildings that could be read separately in that figure (not only those ≥ 150 m; the 205 m chain and the ambiguous 142–150 m band were excluded) is therefore reported as a secondary result. The verdict stays on the pre-decided ≥ 150 m set.
 
 Table X lists every change made after pre-registration, with its date and reason.
 
