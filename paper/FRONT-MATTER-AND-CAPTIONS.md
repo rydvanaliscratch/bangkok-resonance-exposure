@@ -1,4 +1,4 @@
-# Title, abstract, keywords and figure captions: corrected, WAITING FOR APPROVAL (25 Nov 2026)
+# Title, abstract, keywords and figure captions (approved by Rydvanali, 25 Nov 2026)
 
 The authors' text (Rydvanali, 25 Nov), with Claude's grammar and fact fixes. **Captions are an exception:** Rydvanali wrote only the facts
 column, so Claude joined those facts to the description of what each figure draws (read from scripts/07_figures.py and the figures
@@ -30,7 +30,7 @@ Bangkok; site resonance; fundamental period; site period; microtremor (HVSR); bu
 
 Change: **added "Bangkok"**. It's the word most people will search for.
 
-## Figure captions (drafted by Claude from the authors' facts; authors to approve)
+## Figure captions
 
 **Figure 1.** Distribution of periods across the 100 m cells of the study area (share of cells; logarithmic period axis). Solid lines: estimated building periods from Eq. (1), T = 0.019H (blue), and from the ASCE 7 formula for all other structural systems, Eq. (3) (orange), using 2018 GHSL cell heights. Dashed line: site period of built cells. Grey bands: period ranges amplified in Bangkok on 28 March 2025, 1–3 s and 5–7 s (Ornthammarath et al., 2025b).
 
