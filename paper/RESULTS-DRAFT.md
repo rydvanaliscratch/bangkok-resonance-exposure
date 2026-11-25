@@ -1,4 +1,4 @@
-# 3. Results (authors' text; 3.1 approved 20 Nov 2026, 3.2 and 3.3 approved 24 Nov 2026; language editing and fact-checking by Claude, see AI-USE-LOG.md)
+# 3. Results (authors' text; 3.1 approved 20 Nov 2026, 3.2 and 3.3 approved 24 Nov 2026, 3.4-3.6 approved 25 Nov 2026; language editing and fact-checking by Claude, see AI-USE-LOG.md)
 
 ## 3.1 V1: the formula against measured towers
 
@@ -11,3 +11,19 @@ We compared 1,540 cells of 100 m, each with at least three OSM buildings that ha
 ## 3.3 V3: the site-period layer against independent stations
 
 Five stations were available, but AIT lies outside our study area (Fig. 3), so the map has no value there; this left four stations. At three of them, the map was within ±25% of the measured period: CU, 0.73 s against the station's 0.79 s (−8%); KU, 0.64 s against 0.68 s (−5%); and TMD, 0.69 s against 0.85 s (−19%). Only MU was outside the ±25% limit: the map gave 0.64 s against the station's 0.86 s (−25.1%). Ultimately, three of four stations agreed, but the criterion required every station, so it was not met. The map's periods were lower than the stations' at all four. As the pre-registration requires, the map was not changed or adjusted to fit the check (Section 2.1).
+
+## 3.4 The main map and H1-H3
+
+The ground periods used by the map ranged from 0.49 to 1.02 s, with a median of 0.74 s (Fig. 3; Section 2.5). Of the 314,806 built cells, 999 (0.32%) were exposed: about 1 in 300, or roughly 10 km² of the city (Fig. 4). Equation (1) was fitted on buildings 7–142 m tall; 144,688 cells lie in that range and contain all 999 exposed cells, so the share there was 0.69%. The other 170,118 cells are below 7 m, whose periods (about 0.13 s or less) are far too short to match the ground (Section 2.4). The exposed cells had average heights of 29 m, 35 m and 45 m (5th, 50th and 95th percentiles; about 9–14 storeys). The sealed rule required at least 100 exposed cells; with 999, all three hypotheses were tested (Section 2.1).
+
+H1 was supported. Of the 999 exposed cells, 886 lay inside Bangkok's 50 districts; the other 113 were in the neighbouring part of the study area. Half of the 886 lay in just four districts: Vadhana (167), Pathum Wan (130), Khlong Toei (95) and Bang Rak (87), together 479. Counted against all 999, five districts were needed (adding Chatuchak, 80). The threshold was fewer than 10 districts, so both counts passed. Twenty-five of the 50 districts had no exposed cell at all (Fig. 7). H2 was not supported. In our cells, 15–40 storeys corresponds to average heights of 48–128 m (at 3.2 m per storey); only 7 of the 999 exposed cells (0.7%) were in that range, against a threshold of at least 60%. H3 was supported. When Eq. (1) was replaced by the ASCE 7 formula for "all other structural systems", Eq. (3), 1,759 cells were exposed under at least one of the two formulas, and 761 of them (43%) changed status; the threshold was 10%. With the ASCE 7 concrete moment-frame formula, Eq. (4), the two sets of exposed cells shared no cell at all (9,577 cells, all different) (Section 2.4).
+
+## 3.5 Baseline and sensitivity
+
+The pre-registered baseline, which used one site period (0.74 s) everywhere, gave 865 exposed cells, against 999 with the map (Fig. 6). The ground map therefore changed which cells were exposed, not only how many: of the 1,050 cells exposed under at least one of the two versions, 236 (22%) were exposed under only one, so about one exposed cell in five differed between the two versions. The count depended on the window: 449 cells (0.14%) for the narrowest window, 0.90–1.11; 705 for 0.85–1.18; 999 (0.32%) for ours, 0.80–1.25; 1,378 for 0.75–1.33; and 1,879 (0.60%) for the widest, 0.70–1.43 (Fig. 6). With the same window, the storey formula, Eq. (2), gave 2,045, 1,633 or 1,163 cells for storey heights of 3.0, 3.2 or 3.5 m; Eq. (3) gave 1,758 (0.56%); and Eq. (4) gave 8,578 (2.7%), about 8.6 times our count.
+
+## 3.6 Single buildings (added after pre-registration)
+
+This building-level check was added after pre-registration and is exploratory (Section 2.8). Of the OSM buildings, 24,469 have a height: 23,693 under 15 storeys, 657 with 15–40 and 119 over 40 storeys (128 m or taller). Of these, 334 (1.4%) matched the ~1 s ground layer: 306 under 15 storeys, 28 with 15–40 and none over 40; they were 26–51 m tall. Sixteen matched the slow band (4.0–7.6 s), all over 40 storeys (173–318 m), so 16 of the 119 towers; five matched exactly 6.0 s (266–318 m).
+
+When every building period was made 1.30 times longer, to represent strong shaking (Section 2.8), 804 buildings matched the ~1 s layer, all under 15 storeys (21–38 m), so the matches moved to lower buildings. For the slow band, 104 of the 119 towers (130–318 m) matched, up from 16, and six matched exactly 6.0 s (206–276 m). These counts describe only buildings mapped in OSM with a height, which lean towards large, central buildings. They are counts only, and no building is named (Section 2.9, A6).
