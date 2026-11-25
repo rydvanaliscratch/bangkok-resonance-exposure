@@ -1,0 +1,33 @@
+{
+  "label": "ADDED AFTER PRE-REGISTRATION (DECISIONS 2026-11-25); not used for H1-H3",
+  "stations": {
+    "CU": 1.0852,
+    "KU": 1.0575,
+    "MU": 1.3354,
+    "TMD": 1.2373
+  },
+  "k_mean_station_over_layer": 1.1788436986210817,
+  "built_cells": 314806,
+  "exposed_main": 999,
+  "exposed_scaled": 516,
+  "exposed_fraction_scaled": 0.0016391047184615287,
+  "height_m_percentiles_5_50_95_scaled": [
+    34.63764476776123,
+    40.359832763671875,
+    51.85311222076416
+  ],
+  "H2_share_15_to_40_storeys_scaled": 0.12015503875968993,
+  "exposed_in_both": 442,
+  "exposed_in_either": 1073,
+  "exposed_inside_bangkok_scaled": 468,
+  "districts_holding_half_scaled": 3,
+  "districts_with_none_scaled": 27,
+  "top_districts_scaled": {
+    "Vadhana": 108,
+    "Pathum Wan": 77,
+    "Khlong Toei": 57,
+    "Bang Rak": 52,
+    "Chatuchak": 39,
+    "Ratchathewi": 24
+  }
+}

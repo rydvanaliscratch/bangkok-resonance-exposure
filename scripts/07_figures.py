@@ -31,8 +31,8 @@ plt.rcParams.update({
 })
 # Fixed series order: same formula always gets the same colour in every figure.
 SERIES = {"thai_H": "#0969da", "thai_N": "#54aeff", "asce_other": "#bc4c00", "asce_mrf": "#fb8f44"}
-LABEL = {"thai_H": "Thai, T = 0.019H", "thai_N": "Thai, T = 0.069N",
-         "asce_other": "ASCE 7, other systems", "asce_mrf": "ASCE 7, concrete MRF"}
+LABEL = {"thai_H": "Eq. (1), T = 0.019H", "thai_N": "Eq. (2), T = 0.069N",
+         "asce_other": "Eq. (3), ASCE 7 other systems", "asce_mrf": "Eq. (4), ASCE 7 concrete frame"}
 
 
 def extent():
@@ -175,8 +175,8 @@ def fig4(D, F):
             ax.plot([x0, x1, x1, x0, x0], [y0, y0, y1, y1, y0], color=INK, lw=1, ls="--")
             map_axes(ax, "(a)")
     from matplotlib.patches import Patch
-    axes[0].legend(handles=[Patch(color=EXPOSED, label=f"In resonance, {lo} \u2264 R \u2264 {hi} ({n_exp} cells)"),
-                            Patch(color=BASE, label="Built, not in resonance")],
+    axes[0].legend(handles=[Patch(color=EXPOSED, label=f"Exposed, {lo:.2f} \u2264 R \u2264 {hi:.2f} ({n_exp} cells)"),
+                            Patch(color=BASE, label="Built, not exposed")],
                    frameon=True, fontsize=7, loc="lower left", framealpha=0.9)
     fig.tight_layout()
     fig.savefig(F / "fig4_resonance_index.png")
@@ -199,7 +199,7 @@ def fig7(R, F):
     ax.bar(range(len(top)), top.exposed_cells_central, color=colors)
     ax.set_xticks(range(len(top)))
     ax.set_xticklabels(top.district, rotation=60, ha="right", fontsize=7)
-    ax.set_ylabel("Cells in resonance")
+    ax.set_ylabel("Exposed cells")
     ax2 = ax.twinx()
     ax2.plot(range(len(top)), cum.head(15), color=INK, marker="o", ms=3, lw=1.2)
     ax2.axhline(50, color=MUTED, ls=":", lw=1)
@@ -306,8 +306,8 @@ def fig6(R, F):
     ax.axvline(pos[tuple(config.RESONANCE_WINDOW)], color=MUTED, lw=1, ls=":")
     ax.set_xticks(range(len(wins)))
     ax.set_xticklabels([f"{lo:.2f}\u2013{hi:.2f}" for lo, hi in wins])
-    ax.set_xlabel("Resonance window (R range counted as 'in resonance'; dotted = pre-registered)")
-    ax.set_ylabel("Built cells in resonance (%)")
+    ax.set_xlabel("Window (R range counted as exposed; dotted = pre-registered)")
+    ax.set_ylabel("Built cells exposed (%)")
     ax.grid(axis="y", color=GRID, lw=0.5)
     ax.legend(frameon=False, fontsize=8)
     fig.savefig(F / "fig6_sensitivity.png")
