@@ -1,4 +1,4 @@
-# 4.7 Conclusion: Claude's check of Hamza's draft (27 Nov 2026). PENDING APPROVAL by both authors.
+# 4.7 Conclusion: Claude's check of Hamza's draft (27 Nov 2026). APPROVED 27 Nov (all 24 changes; Rydvanali, with Hamza's agreement relayed). Text moved into paper/DISCUSSION-DRAFT.md 4.7.
 
 Rule (17 Nov): grammar and wrong/missing facts only; no new arguments. G = grammar/wording, F = fact, M = missing fact, O = optional.
 Every number checked against results/exposure_summary.json, paper/RESULTS-DRAFT.md and the abstract (FRONT-MATTER-AND-CAPTIONS.md).
