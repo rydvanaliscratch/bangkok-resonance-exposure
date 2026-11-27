@@ -13,7 +13,7 @@ site periods match**
 Rydvanali Yessimkhan (1, *) and Syed Muhammad Hamza Sohaib (2)
 (1) Chindamanee School, 41 Soi 18, Bang Mot, Chom Thong, Bangkok 10150, Thailand
 * Corresponding author: rydvanaliscratch@gmail.com
-(2) [TBC: Hamza's school], [TBC: postal address], [TBC: city]. [TBC: email] · ORCID [TBC, optional]
+(2) Future World Roots Schools and Colleges, Precinct 1, Bahria Town, Karachi 75340, Pakistan. hamza68sohaib@gmail.com
 
 Preprint, not peer reviewed. Version 1, [TBC: posting date] 2026.
 
@@ -52,7 +52,7 @@ Poovarodom et al. (2026) and from the 2013 site tables were also written with th
 (Sections 2.5 and 2.7). The AI assistant also helped find sources, drafted options for decisions (every decision was the
 authors'), reviewed the project, language-edited and fact-checked the sections the authors wrote first (every change
 was listed and approved), joined the authors' facts into the figure captions, and compiled the table of changes
-(Table X), the data and code availability statement and the reference list from the project records, which the authors
+(Table 1), the data and code availability statement and the reference list from the project records, which the authors
 checked. One author (S.M.H.S.) used Gemini (Google) for help installing the software and for wording help on one
 decision-log entry and on Discussion Sections 4.3, 4.4 and 4.6. The authors wrote the Introduction, Methods, Results,
 Discussion and Conclusion themselves, and all interpretation is theirs. The full record is AI-USE-LOG.md in the
@@ -82,7 +82,7 @@ in the repository, so the values can be re-created from the published figure.
 Note for authors: "AI-use log" added to the list (it is in the repo and the AI statement points to it).
 
 ---------------------------------------------------------------------------------------------------------------------
-## E6. Table X. Changes made after pre-registration (13 October 2026)
+## E6. Table 1. Changes made after pre-registration (13 October 2026)
 
 Full text and reasons: DECISIONS.md and PREREG-CHANGES.md (same dates). No hypothesis, threshold, pass mark, primary
 formula or matching window was changed. Two notes about obtaining the 2026 paper (21 and 23 October) are omitted here.
@@ -102,7 +102,7 @@ formula or matching window was changed. Two notes about obtaining the 2026 paper
 | 10 | 25 Nov | Added (sensitivity) | "Site layer raised": every site period × 1.179 (mean station/layer ratio from V3) | Before it was computed; not used for H1–H3 |
 
 Check for authors: the 13 Nov relabel of the 47-building result was withdrawn on 27 Nov before posting
-(fix 1), so it is not in Table X (it never reached the posted paper). It stays in PREREG-CHANGES.md row 17.
+(fix 1), so it is not in Table 1 (it never reached the posted paper). It stays in PREREG-CHANGES.md row 17.
 
 ---------------------------------------------------------------------------------------------------------------------
 ## E7. References (APA 7; author–year, alphabetical; every entry checked 27 Nov 2026)
@@ -119,11 +119,11 @@ Ornthammarath, T., Tha Toe, T. T., Rupakhety, R., Malaga-Chuquitaype, C., Ranawe
 Ornthammarath, T., Warnitchai, P., Maruyama, Y., Pornsopin, P., & Yamazaki, F. (2025b). Far-field ground motion characteristics of the Bangkok Basin, Thailand, in the 2025 Mw 7.7 Mandalay earthquake: Initial insights. *Bulletin of Earthquake Engineering, 23*(15), 6577–6602. https://doi.org/10.1007/s10518-025-02295-7
 Pananont, P., Pholsonda, P., Pornsopin, P., Furlong, K., Hayashi, K., Muangnoi, S., & Prasertwongphilai, K. (2026). Observed H/V responses across Thailand from the 2025 Mw 7.7 Myanmar earthquake: Implications for geologically controlled seismic hazard. *Seismological Research Letters, 97*(3), 1681–1696. https://doi.org/10.1785/0220250388
 Pesaresi, M., & Politis, P. (2023). *GHS-BUILT-H R2023A – GHS building height, derived from AW3D30, SRTM30, and Sentinel2 composite (2018)* [Data set]. European Commission, Joint Research Centre. https://doi.org/10.2905/85005901-3A49-48DD-9D19-6261354F56FE
-Poovarodom, N., Chanpheng, T., & Warnitchai, P. (2013). *Seismic microzonation by investigation of local site characteristics* (Research report RDG5330026). Thailand Research Fund. https://elibrary.tsri.or.th/fullP/RDG5330026/RDG5330026_full.pdf
+Poovarodom, N., Chanpheng, T., & Warnitchai, P. (2013). *Seismic microzonation by investigation of local site characteristics* (Research report RDG5330026). Thailand Science Research and Innovation (TSRI). https://elibrary.tsri.or.th/fullP/RDG5330026/RDG5330026_full.pdf
 Poovarodom, N., Ko, K. T. Z., Likhitsuwan, P., Jirasakjamroonsri, A., & Warnitchai, P. (2026). Dynamic characteristics of tall buildings in Bangkok associated with the 28 March 2025 Mw 7.7 teleseismic earthquake. *Journal of Earthquake Engineering, 30*(16), 3615–3636. https://doi.org/10.1080/13632469.2026.2676969
 Poovarodom, N., Warnitchai, P., Petcharoen, C., Yinghan, P., & Jantasod, M. (2004). Dynamic characteristics of non-seismically designed reinforced concrete buildings with soft soil condition in Bangkok. In *Proceedings of the 13th World Conference on Earthquake Engineering* (Paper No. 1264). Vancouver, Canada. https://wcee.nicee.org/wcee/article/13_1264.pdf
 Pornsopin, P., Chaila, S., Promsuk, C., Kamjudpai, C., Pananont, P., Phetkongsakul, K., Rungjaeng, W., & Boonchu, N. (2024). Seismic hazard microzonation map for the central plain of Thailand. *Progress in Applied Science and Technology, 14*(1), 42–53. https://doi.org/10.60101/past.2024.251551
-Royal Thai Survey Department & OCHA. (n.d.). *Thailand – Subnational administrative boundaries* [Data set; file tha_admin_boundaries.shp.zip, retrieved 17 November 2026]. Humanitarian Data Exchange. [TBC: Hamza pastes the page link he downloaded from]
+Royal Thai Survey Department & OCHA. (n.d.). *Thailand – Subnational administrative boundaries* [Data set; file tha_admin_boundaries.shp.zip, retrieved 17 November 2026]. Humanitarian Data Exchange. https://data.humdata.org/dataset/cod-ab-tha
 Stolte, A., Miranda, C., Baird, A., Bhatta, J., Bothara, J., Sim, C., & Hogan, L. (2026). *Earthquake reconnaissance in Bangkok, Thailand, following the 28 March 2025 Mandalay earthquake* (Final report, rev. 1.0). Natural Hazards Commission Toka Tū Ake. https://www.naturalhazards.govt.nz/assets/Research/NZ-Delegation-28-Mar-2025-Mandalay-EQ-Report-Final.pdf
 Subedi, B., Kiyono, J., Furukawa, A., Ono, Y., Ornthammarath, T., Kitaoka, T., Charatpangoon, B., & Latcharote, P. (2021). Estimation of ground profiles based on microtremor survey in the Bangkok Basin. *Frontiers in Built Environment, 7*, Article 651902. https://doi.org/10.3389/fbuil.2021.651902
 U.S. Geological Survey. (2025). *M 7.7 – 2025 Mandalay, Burma (Myanmar) earthquake* [Event page]. https://earthquake.usgs.gov/earthquakes/eventpage/us7000pn9s
