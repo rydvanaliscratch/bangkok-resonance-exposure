@@ -94,7 +94,7 @@ Five analyses were added after pre-registration. Each was decided and logged bef
 
 (iii) *Shaking during an earthquake.* To represent strong shaking, every building’s period was multiplied by 1.30 (decided on 10 November). Yamanaka et al. (2025) found that most tower periods estimated from videos of the 28 March 2025 earthquake were longer than Eq. (1), with a regression through them about 30% above it; we used 1.30 as this typical value, not a maximum.
 
-(iv) *Secondary V1 result.* [Sentence citing a personal communication; content withheld until the sender permits it to be shared.] The result for all 47 buildings that could be read separately in that figure (not only those ≥ 150 m; the 205 m chain and the ambiguous 142–150 m band were excluded) is therefore reported as a secondary result. The verdict stays on the pre-decided ≥ 150 m set.
+(iv) *Secondary V1 result.* The result for all 47 buildings that could be read separately in Fig. 5 of Poovarodom et al. (2026) (not only those ≥ 150 m; the 205 m chain and the ambiguous 142–150 m band were excluded) is reported as a secondary result. Neither paper lists its buildings, so it could not be confirmed that these buildings are separate from the 74 used to fit the formula. The verdict stays on the pre-decided ≥ 150 m set.
 
 (v) *Site layer raised.* Because V3 found the layer lower than the station at all four stations, every site period was multiplied by k = 1.18, the mean station-to-layer ratio, and the main-map counts were repeated. This rule was set on 25 November 2026, before the analysis was run, and the result is not used for H1–H3.
 
