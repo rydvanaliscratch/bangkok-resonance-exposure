@@ -1,4 +1,4 @@
-# End matter: Claude's draft for the authors (27 Nov 2026). NOT FINAL until both authors approve.
+# End matter (27 Nov 2026). APPROVED by Rydvanali 27 Nov (E2 option a; author-year citations; M1-M4 and R-a applied). Hamza to confirm his title-page details, contributions and AI lines.
 
 Drafted by Claude at Rydvanali's request (27 Nov) from DECISIONS.md, PREREG-CHANGES.md, AI-USE-LOG.md and the sources
 themselves. Because Claude drafted these items (not language-edited an author draft), the AI statement and Methods 2.10
@@ -10,8 +10,9 @@ say so (changes M1-M3 below). Every reference was checked on 27 Nov against the 
 **Testing standard height-to-period formulas against measured tall buildings in Bangkok, and mapping where building and
 site periods match**
 
-Rydvanali Yessimkhan (1, corresponding author) and Syed Muhammad Hamza Sohaib (2)
-(1) Chindamanee School, [TBC: postal address], Bangkok, Thailand. [TBC: email] · [TBC: phone] · ORCID [TBC, optional]
+Rydvanali Yessimkhan (1, *) and Syed Muhammad Hamza Sohaib (2)
+(1) Chindamanee School, 41 Soi 18, Bang Mot, Chom Thong, Bangkok 10150, Thailand
+* Corresponding author: rydvanaliscratch@gmail.com
 (2) [TBC: Hamza's school], [TBC: postal address], [TBC: city]. [TBC: email] · ORCID [TBC, optional]
 
 Preprint, not peer reviewed. Version 1, [TBC: posting date] 2026.
