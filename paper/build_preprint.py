@@ -68,7 +68,7 @@ urlcolor: blue
 
 ^2^ Future World Roots Schools and Colleges, Precinct 1, Bahria Town, Karachi 75340, Pakistan; hamza68sohaib@gmail.com
 
-^\\*^ Corresponding author: rydvanaliscratch@gmail.com
+^\\*^ Corresponding author: rydvanaliscratch@gmail.com; ORCID: <https://orcid.org/0009-0009-7392-0733>
 
 Preprint, not peer reviewed. Version 1, {today}.
 
