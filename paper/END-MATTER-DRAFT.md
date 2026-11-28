@@ -71,7 +71,7 @@ repository.
 
 The code, the pre-registration (git tag v0.1-prereg, 13 October 2026), the decision log, the table of changes, the AI-use
 log and all summary results are available at https://github.com/rydvanaliscratch/bangkok-resonance-exposure and archived
-on Zenodo (https://doi.org/[TBC: DOI]). Input data: building heights from GHS-BUILT-H R2023A (Pesaresi & Politis, 2023;
+on Zenodo (https://doi.org/10.5281/zenodo.24629061). Input data: building heights from GHS-BUILT-H R2023A (Pesaresi & Politis, 2023;
 tile R8_C28, downloaded 30 October 2026; open, reuse with attribution); building heights from OpenStreetMap (OpenStreetMap
 contributors, 2026; downloaded 30 October 2026 via the Overpass API; ODbL); Bangkok district boundaries from the
 Humanitarian Data Exchange (Royal Thai Survey Department & OCHA, n.d.; downloaded 17 November 2026; CC BY-IGO); site
