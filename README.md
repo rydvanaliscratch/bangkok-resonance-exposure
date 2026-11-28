@@ -11,6 +11,12 @@ site period coincide.
 
 Companion to a separate measurement study of short-period Bangkok footbridges, which sit outside the amplified band.
 
+## Status (28 Nov 2026)
+
+Results are in the preprint (link to be added). Check V1 FAILED: T = 0.019H put 4 or 5 of 8 measured towers of 150 m or more
+within ±25% (pass mark 6), so by the pre-registered rule the map is drawn but **labelled unreliable**: read it as a
+pattern, not a count. V2 (heights) and V3 (site layer) also showed clear weaknesses. Details: `PREREG-CHANGES.md`, `DECISIONS.md`.
+
 ## Method in one paragraph
 
 GHSL building height → building period with an empirical formula fitted to measured Thai buildings (T = 0.019H)
@@ -53,15 +59,15 @@ put inputs in `data/inputs/` (formats in **INPUTS.md**), run `python run_all.py`
 | Data | Licence | Note |
 |---|---|---|
 | GHSL GHS-BUILT-H R2023A (European Commission, JRC) | CC BY 4.0 | not redistributed here; downloaded by `scripts/01` |
-| OpenStreetMap | ODbL | © OpenStreetMap contributors; files derived from OSM (`gate_v2_cells.csv`) are ODbL |
+| OpenStreetMap | ODbL | © OpenStreetMap contributors; `data/inputs/osm_buildings.geojson` and files derived from it (`gate_v2_cells.csv`) are ODbL |
 | Site periods | per source | Poovarodom, Chanpheng & Warnitchai (2013, TSRI report RDG5330026), 126 sites, extracted by script; Subedi et al. (2021, CC BY), 5 sites for gate V3; credited row by row |
-| District boundaries | see HDX page | Royal Thai Survey Department, via HDX (COD-AB Thailand) |
+| District boundaries | CC BY-IGO | Royal Thai Survey Department, via HDX (COD-AB Thailand), https://data.humdata.org/dataset/cod-ab-tha |
 | Our derived data (`data/derived/`, `results/`) | CC BY 4.0 | except OSM-derived files above |
 | Code | MIT | see LICENSE |
 
 ## Authors
 
-Rydvanali Yessimkhan (Chindamanee School, Bangkok) · Syed Muhammad Hamza Sohaib (Future World, Bahria Town, Karachi)
+Rydvanali Yessimkhan (Chindamanee School, Bangkok) · Syed Muhammad Hamza Sohaib (Future World Roots Schools and Colleges, Karachi)
 
 ## Cite
 
