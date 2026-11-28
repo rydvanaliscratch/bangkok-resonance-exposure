@@ -95,7 +95,7 @@ def fig1(D, F):
         T = grid.read(D / f"period_{name}.tif")
         T = T[~np.isnan(T)]
         if T.size:
-            ax.hist(T, bins=bins, histtype="step", lw=2, color=SERIES[name], label=f"Buildings: {LABEL[name]}",
+            ax.hist(T, bins=bins, histtype="step", lw=2, color=SERIES[name], label=f"Buildings: {LABEL[name].split(',')[0]}",
                     weights=np.full(T.size, 1 / T.size))
     built = ~np.isnan(grid.read(D / f"period_{config.PRIMARY_FORMULA}.tif"))
     s = Ts[built & ~np.isnan(Ts)]
@@ -106,7 +106,7 @@ def fig1(D, F):
     ax.set_xlabel("Period (s)")
     ax.set_ylabel("Share of 100 m cells")
     ax.grid(axis="y", color=GRID, lw=0.5)
-    ax.legend(frameon=False, fontsize=8)
+    ax.legend(frameon=False, fontsize=7.5, loc="upper left")
     fig.savefig(F / "fig1_period_axis.png")
     plt.close(fig)
 
