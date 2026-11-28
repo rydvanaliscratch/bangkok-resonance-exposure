@@ -14,3 +14,6 @@ results/gate_v1.csv
 
 # Fig 5 left panel plots values digitised from the private 2026 JEE paper; not shared without permission (DECISIONS 2026-11-17)
 figures/fig5_validation.png
+
+# preprint build output
+paper/build/
