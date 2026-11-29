@@ -46,68 +46,37 @@ what"; it was missing) and "Conclusion"; R.Y. + "facts for the figure captions".
 ---------------------------------------------------------------------------------------------------------------------
 ## E4. AI statement
 
-The analysis and figure code was written with an AI assistant (Claude, Anthropic) and checked by the authors, who ran
-every script, re-derived all 13 equations and ran the automated tests. The scripts that read values from Fig. 5 of
-Poovarodom et al. (2026) and from the 2013 site tables were also written with the AI assistant and checked by hand
-(Sections 2.5 and 2.7). The AI assistant also helped find sources, drafted options for decisions (every decision was the
-authors'), reviewed the project, language-edited and fact-checked the sections the authors wrote first (every change
-was listed and approved), joined the authors' facts into the figure captions, and compiled the table of changes
-(Table 1), the data and code availability statement and the reference list from the project records, which the authors
-checked. One author (S.M.H.S.) used Gemini (Google) for help installing the software and for wording help on one
-decision-log entry and on Discussion Sections 4.3, 4.4 and 4.6. The authors wrote the Introduction, Methods, Results,
-Discussion and Conclusion themselves, and all interpretation is theirs. The full record is AI-USE-LOG.md in the
-repository.
+Claude (Anthropic) wrote all the analysis code, the figure code and the four automated tests. R.Y. ran every script on his own computer and re-derived all 13 equations used in the code by hand; all four tests passed. Claude also wrote the scripts that read the dots in Fig. 5 of Poovarodom et al. (2026) and the tables of the 2013 report (Poovarodom et al., 2013); these were checked by hand: R.Y. checked 20 random dots (19 agreed after one round of fixes, and the last error was then corrected), and S.M.H.S. checked 20 random rows, all of which matched. Claude also helped with finding sources (each checked against the paper), drafting options for choices (R.Y. decided every one), and reviewing the project for errors. The authors wrote every section; Table 1 and the figure captions were written by the authors from fact lists that Claude compiled from the project records. Claude only fact-checked and copy-edited the drafts (every change listed and approved) and formatted the reference list. S.M.H.S. used Gemini (Google) for help installing the software, for the wording of one decision-log entry, and for copy-editing his own drafts of Discussion Sections 4.3, 4.4 and 4.6. No AI was used to write the Introduction or Conclusion. The full record is AI-USE-LOG.md in the repository. All decisions, interpretation and responsibility are the authors'; AI is not an author.
 
-### Matching fixes needed in Methods 2.10 (its AI paragraph is now not fully true)
-| # | Now | Proposed | Why |
-|---|---|---|---|
-| M1 | "for the wording of one decision-log entry; it was not used for the analysis or the paper." | "for the wording of one decision-log entry and for wording help on Discussion Sections 4.3, 4.4 and 4.6; it was not used for the analysis." | Hamza used Gemini for Discussion wording (27 Nov) |
-| M2 | "and language editing and fact-checking of drafts the authors wrote first." | "language editing and fact-checking of drafts the authors wrote first, joining the authors' facts into figure captions, and compiling the table of changes, the data availability statement and the reference list." | AI-USE-LOG 25 Nov (captions) and 27 Nov (end matter) |
-| M3 | "the text was drafted by the authors" | "the sections were drafted by the authors" | captions and end matter were not drafted by the authors |
-| M4 | "The analysis code" | "The analysis and figure code" | scripts/07_figures.py is Claude's |
+Written by Rydvanali, 29 Nov 2026 (replaces Claude's 27 Nov draft, for engrXiv's AI policy); grammar and fact fixes by Claude, approved 29 Nov.
 
----------------------------------------------------------------------------------------------------------------------
 ## E5. Data and code availability
 
-The code, the pre-registration (git tag v0.1-prereg, 13 October 2026), the decision log, the table of changes, the AI-use
-log and all summary results are available at https://github.com/rydvanaliscratch/bangkok-resonance-exposure and archived
-on Zenodo (https://doi.org/10.5281/zenodo.24629061). Input data: building heights from GHS-BUILT-H R2023A (Pesaresi & Politis, 2023;
-tile R8_C28, downloaded 30 October 2026; open, reuse with attribution); building heights from OpenStreetMap (OpenStreetMap
-contributors, 2026; downloaded 30 October 2026 via the Overpass API; ODbL); Bangkok district boundaries from the
-Humanitarian Data Exchange (Royal Thai Survey Department & OCHA, n.d.; downloaded 17 November 2026; CC BY-IGO); site
-periods from the TSRI report of Poovarodom et al. (2013; free PDF) and from Subedi et al. (2021). The building periods
-read from Fig. 5 of Poovarodom et al. (2026) are not shared, because that paper is under copyright; the reading script is
-in the repository, so the values can be re-created from the published figure.
+All code and records are available at https://github.com/rydvanaliscratch/bangkok-resonance-exposure, with a frozen copy on Zenodo (https://doi.org/10.5281/zenodo.24629061). The repository includes the code, the pre-registration (git tag v0.1-prereg, 13 Oct 2026), the decision log, the table of changes, the AI-use log, and summary results. Input data: GHSL GHS-BUILT-H R2023A heights (Pesaresi & Politis, 2023), tile R8_C28, downloaded 30 Oct 2026, open with attribution; OpenStreetMap buildings (OpenStreetMap contributors, 2026), downloaded 30 Oct 2026, ODbL licence; the Bangkok district boundaries from the Humanitarian Data Exchange (Royal Thai Survey Department & OCHA, n.d.), downloaded 17 Nov 2026, CC BY-IGO licence; and the site periods from Poovarodom et al. (2013) and Subedi et al. (2021). The building periods read from Fig. 5 of Poovarodom et al. (2026) are not shared, because that paper is under copyright. The reading script is public, so anyone can re-create these values from the published figure.
 
-Note for authors: "AI-use log" added to the list (it is in the repo and the AI statement points to it).
+Written by Rydvanali, 29 Nov 2026; grammar and fact fixes by Claude, approved 29 Nov.
 
----------------------------------------------------------------------------------------------------------------------
 ## E6. Table 1. Changes made after pre-registration (13 October 2026)
 
-Full text and reasons: DECISIONS.md and PREREG-CHANGES.md (same dates). No hypothesis, threshold, pass mark, primary
-formula or matching window was changed. Two notes about obtaining the 2026 paper (21 and 23 October) are omitted here.
+Written by Rydvanali, 29 Nov 2026, from fact lists compiled by Claude; grammar and fact fixes by Claude, approved 29 Nov.
 
-| # | Date (2026) | Kind | Change | When it was decided |
+| # | Date (2026) | Kind | Change | When decided |
 |---|---|---|---|---|
-| 1 | 27 Oct | Correction | The pre-registration names the formula's source as "Yodsudjai et al. (2025)"; the correct source is Ornthammarath et al. (2025a) | On reading the source |
-| 2 | 27 Oct | Rule interpreted | V1 verdict uses only buildings of 150 m or more (the formula was fitted on 7–142 m); 142–150 m excluded as ambiguous; all readable buildings reported as a secondary result that may include fitting buildings | Before any value was read from Fig. 5 |
-| 3 | 27 Oct – 9 Nov | Gap filled | How Fig. 5 values are read: fixed rules, a script with two blind 20-marker checks by an author, a positive control (slope within 3% of the paper's 0.0202), and one test per building using its longer period | Before any value was read |
-| 4 | 10 Nov | Rule interpreted | Four markers on one line at 205 m read as two buildings; all three pairings computed; V1 stated as pass or fail only if all agree | Before the authors saw V1 (the AI assistant had seen it while testing code; disclosed) |
-| 5 | 10 Nov | Gap filled | Primary site period = the ~1 s peak (Bangkok also has peaks near 3 and 6 s) | Before any site value was entered or any map was run |
-| 5b | 10 Nov | Gap filled | For H1, each cell is assigned to the district that contains its centre | Coded before H1 was run (17 Nov) |
-| 6 | 10 Nov | Added (exploratory) | Second map with the ~6 s deep-basin period (4.0–7.6 s) | Before it was computed; not used for H1–H3 |
+| 1 | 27 Oct | Correction | The pre-registration names the formula's source "Yodsudjai et al. (2025)"; the correct source is Ornthammarath et al. (2025a) | Found when reading the source, before any result |
+| 2 | 27 Oct | Rule interpreted | The V1 verdict uses only buildings ≥150 m (the formula was fitted on 7–142 m); buildings of 142–150 m were excluded as ambiguous; all readable buildings are reported as a secondary result that may include fitting buildings | Before any value was read from Fig. 5 |
+| 3 | 27 Oct – 9 Nov | Gap filled | Set how Fig. 5 is read: written rules, a script, two blind 20-dot checks by R.Y., a slope check within 3% of the paper's 0.0202, and one test per building using its longer period | Before any value was read |
+| 4 | 10 Nov | Rule interpreted | Four dots on one line at 205 m were read as two buildings, and all three pairings were computed; pass or fail is stated only if all agree | Before the authors saw V1. Claude had already run V1 while testing the code. |
+| 5 | 10 Nov | Gap filled | The primary site period is the ~1 s peak (Bangkok also has peaks near 3 and 6 s) | Before any site value was entered or any map run |
+| 5b | 10 Nov | Gap filled | H1: each cell counts for the district that contains its centre | Coded before H1 was run (17 Nov) |
+| 6 | 10 Nov | Added (exploratory) | Buildings compared with the deep-basin period, 4.0–7.6 s, at building level only; no 6 s cell map was drawn | Before it was computed; not used for H1–H3 |
 | 7 | 10 Nov | Added (exploratory) | Building-level check with OpenStreetMap heights | Before it was computed; not used for H1–H3 |
-| 8 | 10 Nov | Added (exploratory) | Building periods × 1.30 to represent strong shaking (building-level check only) | Before it was computed; not used for H1–H3 |
-| 9 | 15 Nov | Gap filled | Site-period layer built from 126 sites of Poovarodom et al. (2013) instead of 5 sites of Subedi et al. (2021); the 5 Subedi sites became the independent check V3 | Before the main map was run |
-| 10 | 25 Nov | Added (sensitivity) | "Site layer raised": every site period × 1.179 (mean station/layer ratio from V3) | Before it was computed; not used for H1–H3 |
+| 8 | 10 Nov | Added (exploratory) | Building periods ×1.30 to represent strong shaking (building-level check only) | Before it was computed; not used for H1–H3 |
+| 9 | 15 Nov | Gap filled | Site layer built from 126 sites (Poovarodom et al., 2013) instead of 5 (Subedi et al., 2021); Subedi's 5 became check V3 | Before the main map was run |
+| 10 | 25 Nov | Added (sensitivity) | Every site period ×1.179, the average station-to-layer ratio from V3 | Before it was computed; not used for H1–H3 |
 
-Check for authors: the 13 Nov relabel of the 47-building result was withdrawn on 27 Nov before posting
-(fix 1), so it is not in Table 1 (it never reached the posted paper). It stays in PREREG-CHANGES.md row 17.
-
----------------------------------------------------------------------------------------------------------------------
 ## E7. References (APA 7; author–year, alphabetical; every entry checked 27 Nov 2026)
 
-American Society of Civil Engineers. (2021). *Minimum design loads and associated criteria for buildings and other structures* (ASCE/SEI 7-22). https://doi.org/10.1061/9780784415788
+ASCE (American Society of Civil Engineers). (2021). *Minimum design loads and associated criteria for buildings and other structures* (ASCE/SEI 7-22). https://doi.org/10.1061/9780784415788
 Gangone, G., Gallipoli, M. R., Tragni, N., Vignola, L., & Caputo, R. (2023). Soil-building resonance effect in the urban area of Villa d'Agri (Southern Italy). *Bulletin of Earthquake Engineering, 21*(7), 3273–3296. https://doi.org/10.1007/s10518-023-01644-8
 Keçeli, A., & Cevher, M. (2018). Zemin hakim periyodu ve bina yüksekliği rezonans ilişkisi [Soil dominant period and resonance relation of building height]. *Uygulamalı Yerbilimleri Dergisi, 17*(2), 203–224. https://doi.org/10.30706/uybd.463982
 Khaosod English. (2025, March 31). Probe focuses Thai-Chinese venture in Bangkok's fatal building collapse. https://www.khaosodenglish.com/featured/2025/03/31/probe-focuses-thai-chinese-venture-in-bangkoks-fatal-building-collapse/
@@ -126,7 +95,7 @@ Pornsopin, P., Chaila, S., Promsuk, C., Kamjudpai, C., Pananont, P., Phetkongsak
 Royal Thai Survey Department & OCHA. (n.d.). *Thailand – Subnational administrative boundaries* [Data set; file tha_admin_boundaries.shp.zip, retrieved 17 November 2026]. Humanitarian Data Exchange. https://data.humdata.org/dataset/cod-ab-tha
 Stolte, A., Miranda, C., Baird, A., Bhatta, J., Bothara, J., Sim, C., & Hogan, L. (2026). *Earthquake reconnaissance in Bangkok, Thailand, following the 28 March 2025 Mandalay earthquake* (Final report, rev. 1.0). Natural Hazards Commission Toka Tū Ake. https://www.naturalhazards.govt.nz/assets/Research/NZ-Delegation-28-Mar-2025-Mandalay-EQ-Report-Final.pdf
 Subedi, B., Kiyono, J., Furukawa, A., Ono, Y., Ornthammarath, T., Kitaoka, T., Charatpangoon, B., & Latcharote, P. (2021). Estimation of ground profiles based on microtremor survey in the Bangkok Basin. *Frontiers in Built Environment, 7*, Article 651902. https://doi.org/10.3389/fbuil.2021.651902
-U.S. Geological Survey. (2025). *M 7.7 – 2025 Mandalay, Burma (Myanmar) earthquake* [Event page]. https://earthquake.usgs.gov/earthquakes/eventpage/us7000pn9s
+USGS (U.S. Geological Survey). (2025). *M 7.7 – 2025 Mandalay, Burma (Myanmar) earthquake* [Event page]. https://earthquake.usgs.gov/earthquakes/eventpage/us7000pn9s
 Warnitchai, P. (2025). *Understanding earthquake risk in Thailand: Reflections on the 28 March 2025 event* [Extended abstract]. TSER2025, Bangkok, Thailand. https://earth.nrct.go.th/EarthLib/dashboard/uploads/documents/tser2025_13_690b816467fd2_1762361700.pdf
 Yamanaka, H., Wenzel, A. M., Tsuno, S., Matsuoka, M., Kishiki, S., Hirano, I., Kosaka, H., Maruyama, Y., Shoji, G., Poovarodom, N., Likhitsuwan, P., Ornthammarath, T., & Warnitchai, P. (2025). *Earthquake response of high-rise buildings due to long-period ground motions in the Bangkok Metropolitan Area during the 2025 Myanmar earthquake* [Extended abstract]. TSER2025, Bangkok, Thailand. https://earth.nrct.go.th/EarthLib/dashboard/uploads/documents/tser2025_14_690b816469afe_1762361700.pdf
 

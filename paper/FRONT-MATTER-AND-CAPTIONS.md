@@ -27,18 +27,18 @@ Bangkok; site resonance; fundamental period; site period; microtremor (HVSR); bu
 
 Change: **added "Bangkok"**. It's the word most people will search for.
 
-## Figure captions
+## Figure captions (rewritten by the authors, 29 Nov 2026, from fact lists compiled by Claude; grammar and fact fixes by Claude, approved)
 
-**Figure 1.** Distribution of periods across the 100 m cells of the study area (share of cells; logarithmic period axis). Solid lines: estimated building periods from Eq. (1), T = 0.019H (blue), and from the ASCE 7 formula for all other structural systems, Eq. (3) (orange), using 2018 GHSL cell heights. Dashed line: site period of built cells. Grey bands: period ranges amplified in Bangkok on 28 March 2025, 1–3 s and 5–7 s (Ornthammarath et al., 2025b).
+**Figure 1.** Share of 100 m cells at each period (log period axis). Blue: building periods from Eq. (1), T = 0.019H. Orange: building periods from Eq. (3), ASCE 7 "all other structural systems". Heights: GHSL, 2018. Dashed black: site period of built cells. Grey bands: periods amplified in Bangkok on 28 March 2025, 1–3 s and 5–7 s (Ornthammarath et al., 2025b).
 
-**Figure 2.** Estimated building period, T = 0.019H, for each 100 m cell (logarithmic colour scale, s). Heights: GHSL ANBH, release R2023A, year 2018, averaged over each cell. Coordinates: UTM zone 47N (km).
+**Figure 2.** Building period from T = 0.019H for each 100 m cell, on a log colour scale in seconds. Heights are GHSL ANBH, release R2023A, year 2018, averaged per cell; axes are in UTM zone 47N (km).
 
-**Figure 3.** Site-period layer for the ~1 s peak (s), interpolated linearly between microtremor sites. Black dots: sites used to build the layer (126 sites from Poovarodom et al., 2013; only 19 lie inside the mapped area). White triangles: the four independent V3 stations inside the area (Subedi et al., 2021). Thin lines: Bangkok's 50 district boundaries.
+**Figure 3.** Site-period layer for the ~1 s peak (s), a straight-line interpolation between microtremor sites. Black dots: the 126 sites used (Poovarodom et al., 2013), of which only 19 are inside the area. White triangles: the 4 V3 check stations inside the area (Subedi et al., 2021). Thin lines: the 50 district boundaries.
 
-**Figure 4.** Exposed cells (red; 0.80 ≤ R ≤ 1.25; 999 cells) and built cells that are not exposed (grey), using T = 0.019H and 100 m cells: (a) the whole study area, where the dashed box marks (b) a 20 km × 20 km zoom on central Bangkok. Lines: district boundaries. The map is labelled unreliable because the formula test V1 failed (Section 4.1).
+**Figure 4.** Red: exposed cells (0.80 ≤ R ≤ 1.25; 999 cells). Grey: built, not exposed. Uses T = 0.019H and 100 m cells. (a) The whole area; the dashed box marks (b), a 20 km × 20 km zoom on central Bangkok. Lines: districts. The map is labelled unreliable because V1 failed (Section 4.1).
 
-**Figure 5.** (a) V1: error of T = 0.019H (%) for the 8 buildings of 150 m or more, ordered by height; circles are within ±25% (grey band), crosses outside. The dotted line joins the two possible values for the 205 m chain, which depend on how its markers are paired. 4–5 of the 8 were within ±25%, against a pass mark of 6. Measured periods digitised from Fig. 5 of Poovarodom et al. (2026); buildings are not named. (b) V2: GHSL height against mean OpenStreetMap height for the 1,540 cells with at least three OSM buildings; the line marks equal heights.
+**Figure 5.** (a) V1: error of T = 0.019H (%) for the 8 buildings ≥150 m, ordered by height. Circles: within ±25% (grey band); crosses: outside. Dotted line: joins the 2 possible values of the 205 m chain (depends on the pairing). 4–5 of the 8 were within ±25%, against a pass mark of 6. Measured periods read from Fig. 5 of Poovarodom et al. (2026); no building named. (b) V2: GHSL height against average OSM height for the 1,540 cells with ≥3 OSM buildings; the line marks equal heights.
 
-**Figure 6.** Share of built cells exposed (%) for five resonance windows and four period formulas: Eq. (1), T = 0.019H; Eq. (2), T = 0.069N with 3.2 m storeys; Eq. (3), ASCE 7 all other structural systems; and Eq. (4), ASCE 7 concrete moment-resisting frames. Dotted line: the pre-registered window, 0.80–1.25. The one-site-period baseline is not shown (Section 3.5).
+**Figure 6.** Share of built cells exposed (%) for 5 windows and 4 formulas: Eq. (1); Eq. (2) with 3.2 m storeys; Eq. (3); Eq. (4), ASCE 7 concrete moment-resisting frames. Dotted line: the pre-registered window 0.80–1.25. The one-site-period baseline isn't shown (Section 3.5).
 
-**Figure 7.** Exposed cells in the 15 Bangkok districts with the most exposed cells (bars, left axis) and their cumulative share of the 886 exposed cells inside Bangkok (line, right axis; dotted line at 50%). Red: the four districts that together hold half. Twenty-five of the 50 districts have no exposed cell.
+**Figure 7.** The 15 Bangkok districts with the most exposed cells (bars, left axis) and their running share of the 886 exposed cells inside Bangkok (line, right axis; the dotted line marks 50%). Red: the 4 districts that together hold half. Twenty-five of the 50 districts have none.

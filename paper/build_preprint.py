@@ -44,7 +44,6 @@ ai = sec("E4").split("\n\n")[1].split("\n###")[0].strip()
 avail = sec("E5").split("\n\n")[1].strip()
 table = [l for l in sec("E6").split("\n") if l.startswith("|")]
 table[1] = "|--|-------|-------------|-------------------------------------------|--------------------|"
-table_intro = sec("E6").split("\n\n")[1].strip()
 linkify = lambda s: re.sub(r"(?<!<)(https?://[^\s)\]]+?)([.,;]?)(?=\s|\)|$)", r"<\1>\2", s)
 refs = [l for l in sec("E7").split("### Reference notes")[0].split("\n")[1:] if l.strip()]
 assert len(refs) == 22, len(refs)
@@ -88,8 +87,6 @@ Preprint, not peer reviewed. Version 1, {today}.
 
 # Table 1. Changes made after pre-registration (13 October 2026) {{-}}
 
-{table_intro}
-
 {chr(10).join(table)}
 
 # AI statement {{-}}
@@ -115,7 +112,7 @@ HDR = r"""\usepackage{setspace}\setstretch{1.15}
 \usepackage{xurl}
 \setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
 \usepackage{fancyhdr}
-\fancypagestyle{plain}{\fancyhf{}\fancyhead[C]{\footnotesize Non-peer-reviewed preprint submitted to EarthArXiv}\fancyfoot[C]{\thepage}\renewcommand{\headrulewidth}{0pt}}
+\fancypagestyle{plain}{\fancyhf{}\fancyhead[C]{\footnotesize Non-peer-reviewed preprint submitted to engrXiv}\fancyfoot[C]{\thepage}\renewcommand{\headrulewidth}{0pt}}
 \pagestyle{plain}
 """
 (OUT / "header.tex").write_text(HDR)
